@@ -1,0 +1,52 @@
+[0.019s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/luka/yolo_ws/src/yolobot_gazebo -DCMAKE_INSTALL_PREFIX=/home/luka/yolo_ws/install/yolobot_gazebo
+[0.220s] -- The C compiler identification is GNU 13.3.0
+[0.437s] -- The CXX compiler identification is GNU 13.3.0
+[0.478s] -- Detecting C compiler ABI info
+[0.655s] -- Detecting C compiler ABI info - done
+[0.680s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.681s] -- Detecting C compile features
+[0.682s] -- Detecting C compile features - done
+[0.706s] -- Detecting CXX compiler ABI info
+[1.015s] -- Detecting CXX compiler ABI info - done
+[1.051s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.051s] -- Detecting CXX compile features
+[1.052s] -- Detecting CXX compile features - done
+[1.065s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.524s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.850s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.856s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.262s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.274s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.276s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.281s] -- Added test 'lint_cmake' to check CMake code style
+[2.286s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.300s] -- Added test 'xmllint' to check XML markup files
+[2.306s] -- Configuring done (2.3s)
+[2.316s] -- Generating done (0.0s)
+[2.322s] -- Build files have been written to: /home/luka/yolo_ws/build/yolobot_gazebo
+[2.343s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/luka/yolo_ws/src/yolobot_gazebo -DCMAKE_INSTALL_PREFIX=/home/luka/yolo_ws/install/yolobot_gazebo
+[2.345s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[2.498s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[2.499s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo
+[2.519s] -- Install configuration: ""
+[2.519s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo//launch
+[2.520s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo//launch/start_world_launch.py
+[2.521s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo//launch/yolobot_launch.py
+[2.521s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo//worlds
+[2.522s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo//worlds/yolo_test.world
+[2.522s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/ament_index/resource_index/package_run_dependencies/yolobot_gazebo
+[2.522s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/ament_index/resource_index/parent_prefix_path/yolobot_gazebo
+[2.522s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/ament_prefix_path.sh
+[2.522s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/ament_prefix_path.dsv
+[2.523s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/path.sh
+[2.523s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/path.dsv
+[2.523s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.bash
+[2.523s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.sh
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.zsh
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.dsv
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.dsv
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/ament_index/resource_index/packages/yolobot_gazebo
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/cmake/yolobot_gazeboConfig.cmake
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/cmake/yolobot_gazeboConfig-version.cmake
+[2.526s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.xml
+[2.553s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo

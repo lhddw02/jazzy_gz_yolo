@@ -1,0 +1,22 @@
+[1.672s] Invoking command in '/home/luka/yolo_ws/src/ros2_opencv': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/luka/yolo_ws/build/ros2_opencv/build install --record /home/luka/yolo_ws/build/ros2_opencv/install.log --single-version-externally-managed install_data
+[2.156s] running egg_info
+[2.197s] writing ../../build/ros2_opencv/ros2_opencv.egg-info/PKG-INFO
+[2.198s] writing dependency_links to ../../build/ros2_opencv/ros2_opencv.egg-info/dependency_links.txt
+[2.199s] writing entry points to ../../build/ros2_opencv/ros2_opencv.egg-info/entry_points.txt
+[2.199s] writing requirements to ../../build/ros2_opencv/ros2_opencv.egg-info/requires.txt
+[2.199s] writing top-level names to ../../build/ros2_opencv/ros2_opencv.egg-info/top_level.txt
+[2.281s] reading manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'
+[2.282s] writing manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'
+[2.282s] running build
+[2.282s] running build_py
+[2.282s] running install
+[2.290s] running install_lib
+[2.339s] running install_data
+[2.339s] running install_egg_info
+[2.382s] removing '/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info' (and everything under it)
+[2.383s] Copying ../../build/ros2_opencv/ros2_opencv.egg-info to /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info
+[2.384s] running install_scripts
+[2.659s] Installing camera_publisher script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv
+[2.659s] Installing subscriber_image script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv
+[2.659s] writing list of installed files to '/home/luka/yolo_ws/build/ros2_opencv/install.log'
+[2.707s] Invoked command in '/home/luka/yolo_ws/src/ros2_opencv' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/luka/yolo_ws/build/ros2_opencv/build install --record /home/luka/yolo_ws/build/ros2_opencv/install.log --single-version-externally-managed install_data

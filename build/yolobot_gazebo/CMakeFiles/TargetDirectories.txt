@@ -1,0 +1,10 @@
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/uninstall.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/yolobot_gazebo_uninstall.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/start_world_launch.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/test.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/edit_cache.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/rebuild_cache.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/list_install_components.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/install.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/install/local.dir
+/home/luka/yolo_ws/build/yolobot_gazebo/CMakeFiles/install/strip.dir

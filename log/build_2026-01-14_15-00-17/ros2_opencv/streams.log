@@ -1,0 +1,21 @@
+[2.350s] Invoking command in '/home/luka/yolo_ws/src/ros2_opencv': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/luka/yolo_ws/build/ros2_opencv/build install --record /home/luka/yolo_ws/build/ros2_opencv/install.log --single-version-externally-managed install_data
+[3.079s] running egg_info
+[3.144s] writing ../../build/ros2_opencv/ros2_opencv.egg-info/PKG-INFO
+[3.145s] writing dependency_links to ../../build/ros2_opencv/ros2_opencv.egg-info/dependency_links.txt
+[3.145s] writing entry points to ../../build/ros2_opencv/ros2_opencv.egg-info/entry_points.txt
+[3.145s] writing requirements to ../../build/ros2_opencv/ros2_opencv.egg-info/requires.txt
+[3.145s] writing top-level names to ../../build/ros2_opencv/ros2_opencv.egg-info/top_level.txt
+[3.278s] reading manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'
+[3.280s] writing manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'
+[3.280s] running build
+[3.280s] running build_py
+[3.281s] running install
+[3.294s] running install_lib
+[3.369s] running install_data
+[3.369s] running install_egg_info
+[3.423s] removing '/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info' (and everything under it)
+[3.424s] Copying ../../build/ros2_opencv/ros2_opencv.egg-info to /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info
+[3.425s] running install_scripts
+[3.678s] Installing camera_publisher script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv
+[3.678s] Installing subscriber_image script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv
+[3.679s] writing list of installed files to '/home/luka/yolo_ws/build/ros2_opencv/install.log'

@@ -1,0 +1,80 @@
+[0.000000] (-) TimerEvent: {}
+[0.000118] (-) JobUnselected: {'identifier': 'yolobot_control'}
+[0.000163] (-) JobUnselected: {'identifier': 'yolobot_description'}
+[0.000193] (-) JobUnselected: {'identifier': 'yolobot_gazebo'}
+[0.000220] (-) JobUnselected: {'identifier': 'yolobot_recognition'}
+[0.000246] (-) JobUnselected: {'identifier': 'yolov8_msgs'}
+[0.000275] (ros2_opencv) JobQueued: {'identifier': 'ros2_opencv', 'dependencies': OrderedDict()}
+[0.000304] (ros2_opencv) JobStarted: {'identifier': 'ros2_opencv'}
+[0.099242] (-) TimerEvent: {}
+[0.199497] (-) TimerEvent: {}
+[0.299720] (-) TimerEvent: {}
+[0.399999] (-) TimerEvent: {}
+[0.500208] (-) TimerEvent: {}
+[0.600422] (-) TimerEvent: {}
+[0.700641] (-) TimerEvent: {}
+[0.800914] (-) TimerEvent: {}
+[0.901142] (-) TimerEvent: {}
+[1.001378] (-) TimerEvent: {}
+[1.101725] (-) TimerEvent: {}
+[1.202080] (-) TimerEvent: {}
+[1.302337] (-) TimerEvent: {}
+[1.402601] (-) TimerEvent: {}
+[1.502927] (-) TimerEvent: {}
+[1.537164] (ros2_opencv) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/ros2_opencv', 'build', '--build-base', '/home/luka/yolo_ws/build/ros2_opencv/build', 'install', '--record', '/home/luka/yolo_ws/build/ros2_opencv/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/luka/yolo_ws/src/ros2_opencv', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share::/media/luka/新增磁碟區/yolobot/models', 'USER': 'luka', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/luka/yolo_ws/install/yolov8_msgs/lib:/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/luka', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/luka/yolo_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2144', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'COLORTERM': 'truecolor', '_CE_M': '', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/luka/yolo_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'luka', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'luka', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/luka/anaconda3/condabin:/home/luka/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/luka/.local/bin:/home/luka/.local/bin', 'SESSION_MANAGER': 'local/luka-Lenovo-ideapad-330S-15IKB:@/tmp/.ICE-unix/2144,unix/luka-Lenovo-ideapad-330S-15IKB:/tmp/.ICE-unix/2144', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/41900706_5663_4da7_a25e_3fa40e9b605c', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RJS1I3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.130', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/luka/yolo_ws/install/yolov8_msgs:/home/luka/yolo_ws/install/yolobot_recognition:/home/luka/yolo_ws/install/yolobot_gazebo:/home/luka/yolo_ws/install/yolobot_description:/home/luka/yolo_ws/install/yolobot_control:/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/luka/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/luka/yolo_ws/build/ros2_opencv', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/luka/anaconda3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:/home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/luka/yolo_ws/install/yolov8_msgs:/home/luka/yolo_ws/install/yolobot_recognition:/home/luka/yolo_ws/install/yolobot_gazebo:/home/luka/yolo_ws/install/yolobot_description:/home/luka/yolo_ws/install/yolobot_control:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.602993] (-) TimerEvent: {}
+[1.703229] (-) TimerEvent: {}
+[1.803470] (-) TimerEvent: {}
+[1.903746] (-) TimerEvent: {}
+[2.004060] (-) TimerEvent: {}
+[2.104329] (-) TimerEvent: {}
+[2.126233] (ros2_opencv) StdoutLine: {'line': b'running egg_info\n'}
+[2.126758] (ros2_opencv) StdoutLine: {'line': b'creating ../../build/ros2_opencv/ros2_opencv.egg-info\n'}
+[2.204409] (-) TimerEvent: {}
+[2.216092] (ros2_opencv) StdoutLine: {'line': b'writing ../../build/ros2_opencv/ros2_opencv.egg-info/PKG-INFO\n'}
+[2.216407] (ros2_opencv) StdoutLine: {'line': b'writing dependency_links to ../../build/ros2_opencv/ros2_opencv.egg-info/dependency_links.txt\n'}
+[2.216700] (ros2_opencv) StdoutLine: {'line': b'writing entry points to ../../build/ros2_opencv/ros2_opencv.egg-info/entry_points.txt\n'}
+[2.217061] (ros2_opencv) StdoutLine: {'line': b'writing requirements to ../../build/ros2_opencv/ros2_opencv.egg-info/requires.txt\n'}
+[2.217351] (ros2_opencv) StdoutLine: {'line': b'writing top-level names to ../../build/ros2_opencv/ros2_opencv.egg-info/top_level.txt\n'}
+[2.217632] (ros2_opencv) StdoutLine: {'line': b"writing manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'\n"}
+[2.304507] (-) TimerEvent: {}
+[2.366416] (ros2_opencv) StdoutLine: {'line': b"reading manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'\n"}
+[2.367351] (ros2_opencv) StdoutLine: {'line': b"writing manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'\n"}
+[2.367657] (ros2_opencv) StdoutLine: {'line': b'running build\n'}
+[2.367863] (ros2_opencv) StdoutLine: {'line': b'running build_py\n'}
+[2.368065] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/build/ros2_opencv/build\n'}
+[2.368378] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/build/ros2_opencv/build/lib\n'}
+[2.368555] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv\n'}
+[2.368795] (ros2_opencv) StdoutLine: {'line': b'copying ros2_opencv/subscriberImage.py -> /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv\n'}
+[2.369045] (ros2_opencv) StdoutLine: {'line': b'copying ros2_opencv/__init__.py -> /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv\n'}
+[2.369191] (ros2_opencv) StdoutLine: {'line': b'copying ros2_opencv/cameraPublisher.py -> /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv\n'}
+[2.369340] (ros2_opencv) StdoutLine: {'line': b'running install\n'}
+[2.382202] (ros2_opencv) StdoutLine: {'line': b'running install_lib\n'}
+[2.404625] (-) TimerEvent: {}
+[2.450737] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv\n'}
+[2.451061] (ros2_opencv) StdoutLine: {'line': b'copying /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv/subscriberImage.py -> /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv\n'}
+[2.451312] (ros2_opencv) StdoutLine: {'line': b'copying /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv/__init__.py -> /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv\n'}
+[2.451527] (ros2_opencv) StdoutLine: {'line': b'copying /home/luka/yolo_ws/build/ros2_opencv/build/lib/ros2_opencv/cameraPublisher.py -> /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv\n'}
+[2.452298] (ros2_opencv) StdoutLine: {'line': b'byte-compiling /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv/subscriberImage.py to subscriberImage.cpython-312.pyc\n'}
+[2.453427] (ros2_opencv) StdoutLine: {'line': b'byte-compiling /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv/__init__.py to __init__.cpython-312.pyc\n'}
+[2.453797] (ros2_opencv) StdoutLine: {'line': b'byte-compiling /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv/cameraPublisher.py to cameraPublisher.cpython-312.pyc\n'}
+[2.454987] (ros2_opencv) StdoutLine: {'line': b'running install_data\n'}
+[2.455295] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/install/ros2_opencv/share/ament_index\n'}
+[2.455592] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/install/ros2_opencv/share/ament_index/resource_index\n'}
+[2.455774] (ros2_opencv) StdoutLine: {'line': b'creating /home/luka/yolo_ws/install/ros2_opencv/share/ament_index/resource_index/packages\n'}
+[2.456058] (ros2_opencv) StdoutLine: {'line': b'copying resource/ros2_opencv -> /home/luka/yolo_ws/install/ros2_opencv/share/ament_index/resource_index/packages\n'}
+[2.456253] (ros2_opencv) StdoutLine: {'line': b'copying package.xml -> /home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv\n'}
+[2.456427] (ros2_opencv) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.504719] (-) TimerEvent: {}
+[2.543305] (ros2_opencv) StdoutLine: {'line': b'Copying ../../build/ros2_opencv/ros2_opencv.egg-info to /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info\n'}
+[2.546837] (ros2_opencv) StdoutLine: {'line': b'running install_scripts\n'}
+[2.604812] (-) TimerEvent: {}
+[2.705058] (-) TimerEvent: {}
+[2.805289] (-) TimerEvent: {}
+[2.882507] (ros2_opencv) StdoutLine: {'line': b'Installing camera_publisher script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv\n'}
+[2.882830] (ros2_opencv) StdoutLine: {'line': b'Installing subscriber_image script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv\n'}
+[2.883224] (ros2_opencv) StdoutLine: {'line': b"writing list of installed files to '/home/luka/yolo_ws/build/ros2_opencv/install.log'\n"}
+[2.905384] (-) TimerEvent: {}
+[2.941844] (ros2_opencv) CommandEnded: {'returncode': 0}
+[2.962775] (ros2_opencv) JobEnded: {'identifier': 'ros2_opencv', 'rc': 0}
+[2.963731] (-) EventReactorShutdown: {}

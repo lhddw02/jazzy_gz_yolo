@@ -1,0 +1,170 @@
+[0.050s] Invoking command in '/home/luka/yolo_ws/build/yolov8_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolov8_msgs -- -j4 -l4
+[0.181s] [  2%] Built target yolov8_msgs__rosidl_generator_type_description
+[0.209s] [  2%] Built target ament_cmake_python_copy_yolov8_msgs
+[0.247s] [ 20%] Built target yolov8_msgs__rosidl_generator_c
+[0.249s] [ 22%] Built target yolov8_msgs__cpp
+[0.299s] [ 31%] Built target yolov8_msgs__rosidl_typesupport_introspection_c
+[0.317s] [ 40%] Built target yolov8_msgs__rosidl_typesupport_c
+[0.335s] [ 50%] Built target yolov8_msgs__rosidl_typesupport_fastrtps_c
+[0.368s] [ 59%] Built target yolov8_msgs__rosidl_typesupport_introspection_cpp
+[0.407s] [ 68%] Built target yolov8_msgs__rosidl_typesupport_cpp
+[0.417s] [ 77%] Built target yolov8_msgs__rosidl_typesupport_fastrtps_cpp
+[0.454s] [ 77%] Built target yolov8_msgs
+[0.492s] [ 79%] Built target yolov8_msgs__py
+[0.534s] [ 86%] Built target yolov8_msgs__rosidl_generator_py
+[0.625s] [ 90%] Built target yolov8_msgs_s__rosidl_typesupport_introspection_c
+[0.635s] [ 95%] Built target yolov8_msgs_s__rosidl_typesupport_c
+[0.637s] [100%] Built target yolov8_msgs_s__rosidl_typesupport_fastrtps_c
+[0.878s] running egg_info
+[1.005s] writing yolov8_msgs.egg-info/PKG-INFO
+[1.005s] writing dependency_links to yolov8_msgs.egg-info/dependency_links.txt
+[1.006s] writing top-level names to yolov8_msgs.egg-info/top_level.txt
+[1.399s] reading manifest file 'yolov8_msgs.egg-info/SOURCES.txt'
+[1.399s] writing manifest file 'yolov8_msgs.egg-info/SOURCES.txt'
+[1.475s] [100%] Built target ament_cmake_python_build_yolov8_msgs_egg
+[1.532s] Invoked command in '/home/luka/yolo_ws/build/yolov8_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolov8_msgs -- -j4 -l4
+[1.539s] Invoking command in '/home/luka/yolo_ws/build/yolov8_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolov8_msgs
+[1.579s] -- Install configuration: ""
+[1.583s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/ament_index/resource_index/rosidl_interfaces/yolov8_msgs
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/msg/InferenceResult.json
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Yolov8Inference.json
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/yolov8_inference.h
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail
+[1.584s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__type_support.c
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__struct.h
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__struct.h
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__functions.h
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__description.c
+[1.585s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__type_support.c
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__type_support.h
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__type_support.h
+[1.585s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__functions.c
+[1.586s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__description.c
+[1.588s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__functions.h
+[1.588s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__functions.c
+[1.588s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/inference_result.h
+[1.588s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_generator_c__visibility_control.h
+[1.588s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/library_path.sh
+[1.588s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/library_path.dsv
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_generator_c.so
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__rosidl_typesupport_fastrtps_c.h
+[1.589s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__rosidl_typesupport_fastrtps_c.h
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_fastrtps_c.so
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/inference_result.hpp
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__traits.hpp
+[1.596s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__builder.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__type_support.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__struct.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__struct.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__traits.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__type_support.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__builder.hpp
+[1.600s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/yolov8_inference.hpp
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/dds_fastrtps
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__rosidl_typesupport_fastrtps_cpp.hpp
+[1.601s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__rosidl_typesupport_fastrtps_cpp.hpp
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_fastrtps_cpp.so
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__type_support.c
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__rosidl_typesupport_introspection_c.h
+[1.602s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__type_support.c
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__rosidl_typesupport_introspection_c.h
+[1.602s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[1.613s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_introspection_c.so
+[1.613s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_c.so
+[1.613s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs
+[1.613s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg
+[1.613s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__type_support.cpp
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/yolov8_inference__rosidl_typesupport_introspection_cpp.hpp
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__rosidl_typesupport_introspection_cpp.hpp
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/include/yolov8_msgs/yolov8_msgs/msg/detail/inference_result__type_support.cpp
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_introspection_cpp.so
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_typesupport_cpp.so
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/pythonpath.sh
+[1.614s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/pythonpath.dsv
+[1.615s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs-0.0.0-py3.12.egg-info
+[1.615s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs-0.0.0-py3.12.egg-info/dependency_links.txt
+[1.615s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs-0.0.0-py3.12.egg-info/PKG-INFO
+[1.615s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs-0.0.0-py3.12.egg-info/SOURCES.txt
+[1.615s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs-0.0.0-py3.12.egg-info/top_level.txt
+[1.615s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs
+[1.615s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/__init__.py
+[1.615s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_fastrtps_c.so
+[1.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_c.c
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/_yolov8_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg/__init__.py
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg/_inference_result_s.c
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg/_inference_result.py
+[1.627s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg/_yolov8_inference.py
+[1.629s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg/_yolov8_inference_s.c
+[1.629s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_c.so
+[1.629s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_introspection_c.so
+[1.794s] Listing '/home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs'...
+[1.795s] Listing '/home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/msg'...
+[1.810s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_fastrtps_c.so
+[1.812s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_introspection_c.so
+[1.812s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/python3.12/site-packages/yolov8_msgs/yolov8_msgs_s__rosidl_typesupport_c.so
+[1.813s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/lib/libyolov8_msgs__rosidl_generator_py.so
+[1.814s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/msg/InferenceResult.idl
+[1.814s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Yolov8Inference.idl
+[1.815s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/msg/InferenceResult.msg
+[1.818s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/msg/Yolov8Inference.msg
+[1.820s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/ament_index/resource_index/package_run_dependencies/yolov8_msgs
+[1.820s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/ament_index/resource_index/parent_prefix_path/yolov8_msgs
+[1.820s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/ament_prefix_path.sh
+[1.820s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/ament_prefix_path.dsv
+[1.820s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/path.sh
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/environment/path.dsv
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.bash
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.sh
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.zsh
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/local_setup.dsv
+[1.821s] -- Installing: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/package.dsv
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/ament_index/resource_index/packages/yolov8_msgs
+[1.821s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_cExport.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_cExport-noconfig.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_cppExport.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[1.822s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cExport.cmake
+[1.823s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[1.823s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cExport.cmake
+[1.823s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[1.824s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[1.824s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[1.824s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cppExport.cmake
+[1.824s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[1.825s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_pyExport.cmake
+[1.825s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/export_yolov8_msgs__rosidl_generator_pyExport-noconfig.cmake
+[1.831s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/rosidl_cmake-extras.cmake
+[1.831s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[1.831s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.831s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[1.832s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[1.833s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[1.833s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[1.833s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgsConfig.cmake
+[1.833s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/cmake/yolov8_msgsConfig-version.cmake
+[1.833s] -- Up-to-date: /home/luka/yolo_ws/install/yolov8_msgs/share/yolov8_msgs/package.xml
+[1.835s] Invoked command in '/home/luka/yolo_ws/build/yolov8_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolov8_msgs

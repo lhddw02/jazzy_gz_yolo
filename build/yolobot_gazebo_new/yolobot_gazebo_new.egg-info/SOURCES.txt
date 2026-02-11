@@ -1,0 +1,16 @@
+package.xml
+setup.cfg
+setup.py
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/PKG-INFO
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/SOURCES.txt
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/dependency_links.txt
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/entry_points.txt
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/requires.txt
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/top_level.txt
+../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/zip-safe
+resource/yolobot_gazebo_new
+test/test_copyright.py
+test/test_flake8.py
+test/test_pep257.py
+yolobot_gazebo_new/__init__.py
+yolobot_gazebo_new/yolobot_gazebo_new.py

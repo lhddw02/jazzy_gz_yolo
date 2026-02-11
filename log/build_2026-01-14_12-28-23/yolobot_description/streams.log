@@ -1,0 +1,4 @@
+[0.431s] Invoking command in '/home/luka/yolo_ws/build/yolobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_description -- -j4 -l4
+[0.478s] [0mCMake Error: The source directory "/home/luka/yolo_ws/src/yolobot_description" does not exist.
+[0.478s] Specify --help for usage, or press the help button on the CMake GUI.[0m
+[0.483s] gmake: *** [Makefile:226: cmake_check_build_system] Error 1

@@ -1,0 +1,2 @@
+[console_scripts]
+yolobot_gazebo_new = yolobot_gazebo_new.yolobot_gazebo_new:main

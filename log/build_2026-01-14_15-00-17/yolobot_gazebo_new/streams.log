@@ -1,0 +1,36 @@
+[2.171s] Invoking command in '/home/luka/yolo_ws/src/yolobot_gazebo_new': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/luka/yolo_ws/build/yolobot_gazebo_new/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/yolobot_gazebo_new build --build-base /home/luka/yolo_ws/build/yolobot_gazebo_new/build install --record /home/luka/yolo_ws/build/yolobot_gazebo_new/install.log --single-version-externally-managed install_data
+[2.838s] running egg_info
+[2.838s] creating ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info
+[2.903s] writing ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/PKG-INFO
+[2.903s] writing dependency_links to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/dependency_links.txt
+[2.903s] writing entry points to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/entry_points.txt
+[2.904s] writing requirements to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/requires.txt
+[2.904s] writing top-level names to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/top_level.txt
+[2.904s] writing manifest file '../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/SOURCES.txt'
+[3.033s] reading manifest file '../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/SOURCES.txt'
+[3.034s] writing manifest file '../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/SOURCES.txt'
+[3.035s] running build
+[3.035s] running build_py
+[3.035s] creating /home/luka/yolo_ws/build/yolobot_gazebo_new/build
+[3.036s] creating /home/luka/yolo_ws/build/yolobot_gazebo_new/build/lib
+[3.036s] creating /home/luka/yolo_ws/build/yolobot_gazebo_new/build/lib/yolobot_gazebo_new
+[3.036s] copying yolobot_gazebo_new/__init__.py -> /home/luka/yolo_ws/build/yolobot_gazebo_new/build/lib/yolobot_gazebo_new
+[3.036s] copying yolobot_gazebo_new/yolobot_gazebo_new.py -> /home/luka/yolo_ws/build/yolobot_gazebo_new/build/lib/yolobot_gazebo_new
+[3.036s] running install
+[3.049s] running install_lib
+[3.113s] creating /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new
+[3.114s] copying /home/luka/yolo_ws/build/yolobot_gazebo_new/build/lib/yolobot_gazebo_new/__init__.py -> /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new
+[3.114s] copying /home/luka/yolo_ws/build/yolobot_gazebo_new/build/lib/yolobot_gazebo_new/yolobot_gazebo_new.py -> /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new
+[3.115s] byte-compiling /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new/__init__.py to __init__.cpython-312.pyc
+[3.115s] byte-compiling /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new/yolobot_gazebo_new.py to yolobot_gazebo_new.cpython-312.pyc
+[3.115s] running install_data
+[3.116s] creating /home/luka/yolo_ws/install/yolobot_gazebo_new/share/ament_index
+[3.116s] creating /home/luka/yolo_ws/install/yolobot_gazebo_new/share/ament_index/resource_index
+[3.116s] creating /home/luka/yolo_ws/install/yolobot_gazebo_new/share/ament_index/resource_index/packages
+[3.116s] copying resource/yolobot_gazebo_new -> /home/luka/yolo_ws/install/yolobot_gazebo_new/share/ament_index/resource_index/packages
+[3.116s] copying package.xml -> /home/luka/yolo_ws/install/yolobot_gazebo_new/share/yolobot_gazebo_new
+[3.116s] running install_egg_info
+[3.183s] Copying ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info to /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new-0.0.0-py3.12.egg-info
+[3.184s] running install_scripts
+[3.513s] Installing yolobot_gazebo_new script to /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/yolobot_gazebo_new
+[3.513s] writing list of installed files to '/home/luka/yolo_ws/build/yolobot_gazebo_new/install.log'

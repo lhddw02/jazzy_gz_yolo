@@ -1,0 +1,52 @@
+[0.029s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[0.391s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.391s] -- Found moveit_ros_planning_interface: 2.12.3 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)
+[0.391s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread 
+[0.391s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.397s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.414s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.434s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.888s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[0.960s] -- Found parameter_traits: 0.5.0 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[1.045s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.048s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.174s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.329s] -- Found rclcpp_lifecycle: 28.1.13 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[1.403s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem 
+[1.505s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.766s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono 
+[1.835s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options 
+[1.870s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread 
+[1.929s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[1.929s] -- Found ros2_control: 4.39.2 (/opt/ros/jazzy/share/ros2_control/cmake)
+[1.930s] -- Found ros2_controllers: 4.34.0 (/opt/ros/jazzy/share/ros2_controllers/cmake)
+[1.930s] -- Found controller_manager: 4.39.2 (/opt/ros/jazzy/share/controller_manager/cmake)
+[2.159s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[2.162s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.293s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[2.294s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/luka/yolo_ws/src/yolobot_gazebo/include>
+[2.294s] -- Configured cppcheck exclude dirs and/or files: 
+[2.295s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.295s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.296s] -- Added test 'lint_cmake' to check CMake code style
+[2.297s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.298s] -- Added test 'uncrustify' to check C / C++ code style
+[2.298s] -- Configured uncrustify additional arguments: 
+[2.299s] -- Added test 'xmllint' to check XML markup files
+[2.300s] -- Configuring done (2.2s)
+[2.393s] -- Generating done (0.1s)
+[2.409s] -- Build files have been written to: /home/luka/yolo_ws/build/yolobot_gazebo
+[2.491s] [ 50%] [32mBuilding CXX object CMakeFiles/start_world_launch.dir/src/start_world_launch.cpp.o[0m
+[2.595s] [100%] [32m[1mLinking CXX executable start_world_launch[0m
+[80.636s] [100%] Built target start_world_launch
+[80.651s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[80.665s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo
+[80.675s] -- Install configuration: ""
+[80.675s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/lib/yolobot_gazebo/start_world_launch
+[80.675s] -- Set non-toolchain portion of runtime path of "/home/luka/yolo_ws/install/yolobot_gazebo/lib/yolobot_gazebo/start_world_launch" to ""
+[80.675s] [31mCMake Error at cmake_install.cmake:70 (file):
+[80.676s]   file INSTALL cannot find "/home/luka/yolo_ws/src/yolobot_gazebo/config": No
+[80.676s]   such file or directory.
+[80.676s] 
+[80.676s] [0m
+[80.677s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo

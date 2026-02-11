@@ -1,0 +1,9 @@
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/uninstall.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/yolobot_description_uninstall.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/test.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/edit_cache.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/rebuild_cache.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/list_install_components.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/install.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/install/local.dir
+/home/luka/yolo_ws/build/yolobot_description/CMakeFiles/install/strip.dir

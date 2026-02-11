@@ -1,0 +1,3 @@
+[console_scripts]
+camera_publisher = ros2_opencv.cameraPublisher:main
+subscriber_image = ros2_opencv.subscriberImage:main

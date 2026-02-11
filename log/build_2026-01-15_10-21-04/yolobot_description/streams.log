@@ -1,0 +1,27 @@
+[0.522s] Invoking command in '/home/luka/yolo_ws/build/yolobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_description -- -j4 -l4
+[0.605s] Invoked command in '/home/luka/yolo_ws/build/yolobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_description -- -j4 -l4
+[0.610s] Invoking command in '/home/luka/yolo_ws/build/yolobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_description
+[0.621s] -- Install configuration: ""
+[0.621s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description//launch
+[0.622s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description//launch/spawn_yolobot.py
+[0.622s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description//launch/yolobot.launch.py
+[0.622s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description//launch/spawn_yolobot_launch.launch.py
+[0.622s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description//robot
+[0.622s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description//robot/yolobot.urdf
+[0.623s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/lib/yolobot_description/yolobot.launch.py
+[0.623s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/ament_index/resource_index/package_run_dependencies/yolobot_description
+[0.623s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/ament_index/resource_index/parent_prefix_path/yolobot_description
+[0.623s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/environment/ament_prefix_path.sh
+[0.623s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/environment/ament_prefix_path.dsv
+[0.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/environment/path.sh
+[0.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/environment/path.dsv
+[0.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/local_setup.bash
+[0.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/local_setup.sh
+[0.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/local_setup.zsh
+[0.624s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/local_setup.dsv
+[0.624s] -- Installing: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.dsv
+[0.625s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/ament_index/resource_index/packages/yolobot_description
+[0.625s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/cmake/yolobot_descriptionConfig.cmake
+[0.625s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/cmake/yolobot_descriptionConfig-version.cmake
+[0.625s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.xml
+[0.628s] Invoked command in '/home/luka/yolo_ws/build/yolobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_description

@@ -1,0 +1,9 @@
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/uninstall.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/yolobot_recognition_uninstall.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/test.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/edit_cache.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/rebuild_cache.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/list_install_components.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/install.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/install/local.dir
+/home/luka/yolo_ws/build/yolobot_recognition/CMakeFiles/install/strip.dir

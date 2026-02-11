@@ -1,0 +1,69 @@
+[0.058s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[0.955s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.325s] -- Found moveit_ros_planning_interface: 2.12.3 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)
+[1.395s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread 
+[1.612s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.709s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.837s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.949s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.008s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread 
+[4.223s] -- Found parameter_traits: 0.5.0 (/opt/ros/jazzy/share/parameter_traits/cmake)
+[4.490s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[4.498s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[4.783s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.063s] -- Found rclcpp_lifecycle: 28.1.13 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[5.205s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem 
+[5.344s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[5.706s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono 
+[5.834s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options 
+[5.902s] -- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread 
+[6.009s] -- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)
+[6.010s] -- Found ros2_control: 4.39.2 (/opt/ros/jazzy/share/ros2_control/cmake)
+[6.011s] -- Found ros2_controllers: 4.34.0 (/opt/ros/jazzy/share/ros2_controllers/cmake)
+[6.012s] -- Found controller_manager: 4.39.2 (/opt/ros/jazzy/share/controller_manager/cmake)
+[6.455s] -- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)
+[6.459s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[6.707s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[6.707s] -- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/luka/yolo_ws/src/yolobot_gazebo/include>
+[6.707s] -- Configured cppcheck exclude dirs and/or files: 
+[6.710s] -- Added test 'flake8' to check Python code syntax and style conventions
+[6.710s] -- Configured 'flake8' exclude dirs and/or files: 
+[6.712s] -- Added test 'lint_cmake' to check CMake code style
+[6.712s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[6.715s] -- Added test 'uncrustify' to check C / C++ code style
+[6.715s] -- Configured uncrustify additional arguments: 
+[6.716s] -- Added test 'xmllint' to check XML markup files
+[6.717s] -- Configuring done (6.5s)
+[6.836s] -- Generating done (0.1s)
+[6.887s] -- Build files have been written to: /home/luka/yolo_ws/build/yolobot_gazebo
+[7.019s] [100%] Built target start_world_launch
+[7.044s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[7.048s] Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo
+[7.081s] -- Install configuration: ""
+[7.082s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/lib/yolobot_gazebo/start_world_launch
+[7.085s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/config
+[7.086s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/config/ros_gz_bridge.yaml
+[7.088s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/include
+[7.088s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/include/yolobot_gazebo
+[7.090s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/launch
+[7.090s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/launch/start_world_launch.py
+[7.092s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/launch/yolobot_gazebo.launch.py
+[7.092s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/launch/combined_launch.py
+[7.092s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/worlds
+[7.093s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/worlds/yolo_test.world
+[7.093s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/ament_index/resource_index/package_run_dependencies/yolobot_gazebo
+[7.093s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/ament_index/resource_index/parent_prefix_path/yolobot_gazebo
+[7.093s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/ament_prefix_path.sh
+[7.093s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/ament_prefix_path.dsv
+[7.093s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/path.sh
+[7.094s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/environment/path.dsv
+[7.096s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.bash
+[7.096s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.sh
+[7.096s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.zsh
+[7.097s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/local_setup.dsv
+[7.099s] -- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.dsv
+[7.100s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/ament_index/resource_index/packages/yolobot_gazebo
+[7.100s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/cmake/yolobot_gazeboConfig.cmake
+[7.101s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/cmake/yolobot_gazeboConfig-version.cmake
+[7.102s] -- Up-to-date: /home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.xml
+[7.102s] Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo

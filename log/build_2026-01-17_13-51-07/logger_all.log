@@ -1,0 +1,401 @@
+[0.166s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.166s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72f5e62cb710>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72f5e62cb470>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72f5e62cb470>>, mixin_verb=('build',))
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.212s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.213s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.213s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/luka/yolo_ws'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.214s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.243s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.244s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.245s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extensions ['ignore', 'ignore_ament_install']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extension 'ignore'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extension 'ignore_ament_install'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extensions ['colcon_pkg']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extension 'colcon_pkg'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extensions ['colcon_meta']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extension 'colcon_meta'
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extensions ['ros']
+[0.246s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros2_opencv) by extension 'ros'
+[0.250s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros2_opencv' with type 'ros.ament_python' and name 'ros2_opencv'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extensions ['ignore', 'ignore_ament_install']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'ignore'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'ignore_ament_install'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extensions ['colcon_pkg']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'colcon_pkg'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extensions ['colcon_meta']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'colcon_meta'
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extensions ['ros']
+[0.250s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'ros'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extensions ['cmake', 'python']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'cmake'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'python'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extensions ['python_setup_py']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot) by extension 'python_setup_py'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extensions ['ignore', 'ignore_ament_install']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extension 'ignore'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extension 'ignore_ament_install'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extensions ['colcon_pkg']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extension 'colcon_pkg'
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extensions ['colcon_meta']
+[0.251s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extension 'colcon_meta'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extensions ['ros']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot/yolobot) by extension 'ros'
+[0.252s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yolobot/yolobot' with type 'ros.ament_cmake' and name 'yolobot'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extensions ['ignore', 'ignore_ament_install']
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extension 'ignore'
+[0.252s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extension 'ignore_ament_install'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extensions ['colcon_pkg']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extension 'colcon_pkg'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extensions ['colcon_meta']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extension 'colcon_meta'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extensions ['ros']
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_description) by extension 'ros'
+[0.253s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yolobot_description' with type 'ros.ament_cmake' and name 'yolobot_description'
+[0.253s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extension 'ignore'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extension 'ignore_ament_install'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extensions ['colcon_pkg']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extension 'colcon_pkg'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extensions ['colcon_meta']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extension 'colcon_meta'
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extensions ['ros']
+[0.254s] Level 1:colcon.colcon_core.package_identification:_identify(src/yolobot_gazebo) by extension 'ros'
+[0.255s] DEBUG:colcon.colcon_core.package_identification:Package 'src/yolobot_gazebo' with type 'ros.ament_cmake' and name 'yolobot_gazebo'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extensions ['ignore', 'ignore_ament_install']
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'ignore'
+[0.255s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'ignore_ament_install'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extensions ['colcon_pkg']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'colcon_pkg'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extensions ['colcon_meta']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'colcon_meta'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extensions ['ros']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'ros'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extensions ['cmake', 'python']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'cmake'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'python'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extensions ['python_setup_py']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~) by extension 'python_setup_py'
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extensions ['ignore', 'ignore_ament_install']
+[0.256s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'ignore'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'ignore_ament_install'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extensions ['colcon_pkg']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'colcon_pkg'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extensions ['colcon_meta']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'colcon_meta'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extensions ['ros']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'ros'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extensions ['cmake', 'python']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'cmake'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'python'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extensions ['python_setup_py']
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws) by extension 'python_setup_py'
+[0.257s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extensions ['ignore', 'ignore_ament_install']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'ignore'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'ignore_ament_install'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extensions ['colcon_pkg']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'colcon_pkg'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extensions ['colcon_meta']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'colcon_meta'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extensions ['ros']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'ros'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extensions ['cmake', 'python']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'cmake'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'python'
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extensions ['python_setup_py']
+[0.258s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src) by extension 'python_setup_py'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extensions ['ignore', 'ignore_ament_install']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'ignore'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'ignore_ament_install'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extensions ['colcon_pkg']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'colcon_pkg'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extensions ['colcon_meta']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'colcon_meta'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extensions ['ros']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'ros'
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extensions ['cmake', 'python']
+[0.259s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'cmake'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'python'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extensions ['python_setup_py']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition) by extension 'python_setup_py'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'ignore'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'ignore_ament_install'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extensions ['colcon_pkg']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'colcon_pkg'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extensions ['colcon_meta']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'colcon_meta'
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extensions ['ros']
+[0.260s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'ros'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extensions ['cmake', 'python']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'cmake'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'python'
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extensions ['python_setup_py']
+[0.261s] Level 1:colcon.colcon_core.package_identification:_identify(~/yolo_ws/src/yolobot_recognition/scripts) by extension 'python_setup_py'
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.261s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.281s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.284s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 8 installed packages in /home/luka/yolo_ws/install
+[0.287s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 438 installed packages in /opt/ros/jazzy
+[0.288s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'cmake_args' from command line to 'None'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'cmake_target' from command line to 'None'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'cmake_clean_cache' from command line to 'False'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'cmake_clean_first' from command line to 'False'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'cmake_force_configure' from command line to 'False'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'ament_cmake_args' from command line to 'None'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'catkin_cmake_args' from command line to 'None'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'ros2_opencv' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.359s] DEBUG:colcon.colcon_core.verb:Building package 'ros2_opencv' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/luka/yolo_ws/build/ros2_opencv', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/luka/yolo_ws/install/ros2_opencv', 'merge_install': False, 'path': '/home/luka/yolo_ws/src/ros2_opencv', 'symlink_install': False, 'test_result_base': None}
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'cmake_args' from command line to 'None'
+[0.359s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'cmake_target' from command line to 'None'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.360s] DEBUG:colcon.colcon_core.verb:Building package 'yolobot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/luka/yolo_ws/build/yolobot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/luka/yolo_ws/install/yolobot_description', 'merge_install': False, 'path': '/home/luka/yolo_ws/src/yolobot_description', 'symlink_install': False, 'test_result_base': None}
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.360s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.361s] DEBUG:colcon.colcon_core.verb:Building package 'yolobot_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/luka/yolo_ws/build/yolobot_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/luka/yolo_ws/install/yolobot_gazebo', 'merge_install': False, 'path': '/home/luka/yolo_ws/src/yolobot_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'cmake_args' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'cmake_target' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'cmake_clean_cache' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'cmake_clean_first' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'cmake_force_configure' from command line to 'False'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'ament_cmake_args' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'catkin_cmake_args' from command line to 'None'
+[0.361s] Level 5:colcon.colcon_core.verb:set package 'yolobot' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.361s] DEBUG:colcon.colcon_core.verb:Building package 'yolobot' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/luka/yolo_ws/build/yolobot', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/luka/yolo_ws/install/yolobot', 'merge_install': False, 'path': '/home/luka/yolo_ws/src/yolobot/yolobot', 'symlink_install': False, 'test_result_base': None}
+[0.361s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.363s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.363s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/luka/yolo_ws/src/yolobot_gazebo' with build type 'ament_cmake'
+[0.363s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/luka/yolo_ws/src/yolobot_gazebo'
+[0.367s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.367s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.367s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.374s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/luka/yolo_ws/src/ros2_opencv' with build type 'ament_python'
+[0.375s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_opencv', 'ament_prefix_path')
+[0.375s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/hook/ament_prefix_path.ps1'
+[0.376s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/hook/ament_prefix_path.dsv'
+[0.377s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/hook/ament_prefix_path.sh'
+[0.377s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.377s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.382s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/luka/yolo_ws/src/yolobot_description' with build type 'ament_cmake'
+[0.382s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/luka/yolo_ws/src/yolobot_description'
+[0.382s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.383s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.396s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[0.714s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/luka/yolo_ws/src/ros2_opencv'
+[0.715s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.715s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.722s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_gazebo -- -j4 -l4
+[0.734s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/build/yolobot_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo
+[0.741s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/build/yolobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_description -- -j4 -l4
+[0.766s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolobot_gazebo)
+[0.772s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/build/yolobot_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_gazebo
+[0.777s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo' for CMake module files
+[0.778s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo' for CMake config files
+[0.779s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolobot_gazebo', 'cmake_prefix_path')
+[0.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/hook/cmake_prefix_path.ps1'
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/hook/cmake_prefix_path.dsv'
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/hook/cmake_prefix_path.sh'
+[0.784s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/lib'
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/bin'
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/lib/pkgconfig/yolobot_gazebo.pc'
+[0.789s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/lib/python3.12/site-packages'
+[0.790s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/bin'
+[0.790s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.ps1'
+[0.796s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.dsv'
+[0.797s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.sh'
+[0.798s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.bash'
+[0.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.zsh'
+[0.804s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/yolobot_gazebo/share/colcon-core/packages/yolobot_gazebo)
+[0.808s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolobot_gazebo)
+[0.808s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo' for CMake module files
+[0.809s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo' for CMake config files
+[0.810s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolobot_gazebo', 'cmake_prefix_path')
+[0.810s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/hook/cmake_prefix_path.ps1'
+[0.814s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/hook/cmake_prefix_path.dsv'
+[0.815s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/hook/cmake_prefix_path.sh'
+[0.815s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/lib'
+[0.816s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/bin'
+[0.816s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/lib/pkgconfig/yolobot_gazebo.pc'
+[0.816s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/lib/python3.12/site-packages'
+[0.820s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_gazebo/bin'
+[0.821s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.ps1'
+[0.822s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.dsv'
+[0.824s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.sh'
+[0.825s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.bash'
+[0.826s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_gazebo/share/yolobot_gazebo/package.zsh'
+[0.826s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/yolobot_gazebo/share/colcon-core/packages/yolobot_gazebo)
+[0.830s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/luka/yolo_ws/src/yolobot/yolobot' with build type 'ament_cmake'
+[0.830s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/luka/yolo_ws/src/yolobot/yolobot'
+[0.831s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.831s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.847s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/build/yolobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_description -- -j4 -l4
+[0.847s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/build/yolobot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_description
+[0.856s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/build/yolobot': CMAKE_PREFIX_PATH=/home/luka/yolo_ws/install/yolobot_gazebo:/home/luka/yolo_ws/install/yolov8_msgs:/home/luka/yolo_ws/install/yolobot_recognition:/home/luka/yolo_ws/install/yolobot:/home/luka/yolo_ws/install/yolobot_description:/home/luka/yolo_ws/install/yolobot_control:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot -- -j4 -l4
+[0.871s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolobot_description)
+[0.871s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description' for CMake module files
+[0.874s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/build/yolobot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_description
+[0.875s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description' for CMake config files
+[0.875s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolobot_description', 'cmake_prefix_path')
+[0.876s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/hook/cmake_prefix_path.ps1'
+[0.877s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/hook/cmake_prefix_path.dsv'
+[0.877s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/hook/cmake_prefix_path.sh'
+[0.878s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/lib'
+[0.878s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/bin'
+[0.878s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/lib/pkgconfig/yolobot_description.pc'
+[0.879s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/lib/python3.12/site-packages'
+[0.880s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/bin'
+[0.880s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.ps1'
+[0.883s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.dsv'
+[0.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.sh'
+[0.887s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.bash'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.zsh'
+[0.893s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/yolobot_description/share/colcon-core/packages/yolobot_description)
+[0.899s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolobot_description)
+[0.899s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description' for CMake module files
+[0.905s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description' for CMake config files
+[0.906s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolobot_description', 'cmake_prefix_path')
+[0.906s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/hook/cmake_prefix_path.ps1'
+[0.910s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/hook/cmake_prefix_path.dsv'
+[0.911s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/hook/cmake_prefix_path.sh'
+[0.912s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/lib'
+[0.912s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/bin'
+[0.912s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/lib/pkgconfig/yolobot_description.pc'
+[0.913s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/lib/python3.12/site-packages'
+[0.913s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot_description/bin'
+[0.914s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.ps1'
+[0.915s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.dsv'
+[0.915s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.sh'
+[0.916s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.bash'
+[0.917s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot_description/share/yolobot_description/package.zsh'
+[0.919s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/yolobot_description/share/colcon-core/packages/yolobot_description)
+[0.930s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/build/yolobot' returned '0': CMAKE_PREFIX_PATH=/home/luka/yolo_ws/install/yolobot_gazebo:/home/luka/yolo_ws/install/yolov8_msgs:/home/luka/yolo_ws/install/yolobot_recognition:/home/luka/yolo_ws/install/yolobot:/home/luka/yolo_ws/install/yolobot_description:/home/luka/yolo_ws/install/yolobot_control:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot -- -j4 -l4
+[0.932s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/build/yolobot': CMAKE_PREFIX_PATH=/home/luka/yolo_ws/install/yolobot_gazebo:/home/luka/yolo_ws/install/yolov8_msgs:/home/luka/yolo_ws/install/yolobot_recognition:/home/luka/yolo_ws/install/yolobot:/home/luka/yolo_ws/install/yolobot_description:/home/luka/yolo_ws/install/yolobot_control:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot
+[0.951s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolobot)
+[0.951s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot' for CMake module files
+[0.952s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/build/yolobot' returned '0': CMAKE_PREFIX_PATH=/home/luka/yolo_ws/install/yolobot_gazebo:/home/luka/yolo_ws/install/yolov8_msgs:/home/luka/yolo_ws/install/yolobot_recognition:/home/luka/yolo_ws/install/yolobot:/home/luka/yolo_ws/install/yolobot_description:/home/luka/yolo_ws/install/yolobot_control:/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/luka/yolo_ws/install/yolobot_gazebo_new:/home/luka/yolo_ws/install/ros2_opencv:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot
+[0.952s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot' for CMake config files
+[0.953s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolobot', 'cmake_prefix_path')
+[0.953s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot/share/yolobot/hook/cmake_prefix_path.ps1'
+[0.954s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/yolobot/share/yolobot/hook/cmake_prefix_path.dsv'
+[0.954s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot/share/yolobot/hook/cmake_prefix_path.sh'
+[0.955s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/bin'
+[0.955s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/lib/pkgconfig/yolobot.pc'
+[0.955s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/lib/python3.12/site-packages'
+[0.956s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/bin'
+[0.957s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.ps1'
+[0.957s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.dsv'
+[0.958s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.sh'
+[0.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.bash'
+[0.959s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.zsh'
+[0.960s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/yolobot/share/colcon-core/packages/yolobot)
+[0.961s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(yolobot)
+[0.961s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot' for CMake module files
+[0.962s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot' for CMake config files
+[0.962s] Level 1:colcon.colcon_core.shell:create_environment_hook('yolobot', 'cmake_prefix_path')
+[0.963s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot/share/yolobot/hook/cmake_prefix_path.ps1'
+[0.963s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/yolobot/share/yolobot/hook/cmake_prefix_path.dsv'
+[0.964s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/yolobot/share/yolobot/hook/cmake_prefix_path.sh'
+[0.965s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/bin'
+[0.965s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/lib/pkgconfig/yolobot.pc'
+[0.965s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/lib/python3.12/site-packages'
+[0.966s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/yolobot/bin'
+[0.966s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.ps1'
+[0.967s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.dsv'
+[0.968s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.sh'
+[0.969s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.bash'
+[0.970s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/yolobot/share/yolobot/package.zsh'
+[0.971s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/yolobot/share/colcon-core/packages/yolobot)
+[1.847s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/luka/yolo_ws/src/ros2_opencv': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/luka/yolo_ws/build/ros2_opencv/build install --record /home/luka/yolo_ws/build/ros2_opencv/install.log --single-version-externally-managed install_data
+[2.801s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv' for CMake module files
+[2.801s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/luka/yolo_ws/src/ros2_opencv' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ros2_opencv build --build-base /home/luka/yolo_ws/build/ros2_opencv/build install --record /home/luka/yolo_ws/build/ros2_opencv/install.log --single-version-externally-managed install_data
+[2.802s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv' for CMake config files
+[2.803s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv/lib'
+[2.803s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv/bin'
+[2.803s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv/lib/pkgconfig/ros2_opencv.pc'
+[2.803s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages'
+[2.804s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros2_opencv', 'pythonpath')
+[2.804s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/hook/pythonpath.ps1'
+[2.805s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/hook/pythonpath.dsv'
+[2.805s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/hook/pythonpath.sh'
+[2.806s] Level 1:colcon.colcon_core.environment:checking '/home/luka/yolo_ws/install/ros2_opencv/bin'
+[2.806s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros2_opencv)
+[2.806s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/package.ps1'
+[2.807s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/package.dsv'
+[2.807s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/package.sh'
+[2.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/package.bash'
+[2.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/luka/yolo_ws/install/ros2_opencv/share/ros2_opencv/package.zsh'
+[2.808s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/luka/yolo_ws/install/ros2_opencv/share/colcon-core/packages/ros2_opencv)
+[2.809s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[2.809s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[2.810s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[2.810s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[2.835s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.835s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[2.835s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[2.853s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[2.853s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/luka/yolo_ws/install/local_setup.ps1'
+[2.854s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/luka/yolo_ws/install/_local_setup_util_ps1.py'
+[2.855s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/luka/yolo_ws/install/setup.ps1'
+[2.858s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/luka/yolo_ws/install/local_setup.sh'
+[2.859s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/luka/yolo_ws/install/_local_setup_util_sh.py'
+[2.860s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/luka/yolo_ws/install/setup.sh'
+[2.862s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/luka/yolo_ws/install/local_setup.bash'
+[2.863s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/luka/yolo_ws/install/setup.bash'
+[2.865s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/luka/yolo_ws/install/local_setup.zsh'
+[2.865s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/luka/yolo_ws/install/setup.zsh'

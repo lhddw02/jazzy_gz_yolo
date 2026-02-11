@@ -1,0 +1,58 @@
+[0.029s] Invoking command in '/home/luka/yolo_ws/build/yolobot_recognition': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/luka/yolo_ws/src/yolobot_recognition -DCMAKE_INSTALL_PREFIX=/home/luka/yolo_ws/install/yolobot_recognition
+[0.215s] -- The C compiler identification is GNU 13.3.0
+[0.432s] -- The CXX compiler identification is GNU 13.3.0
+[0.470s] -- Detecting C compiler ABI info
+[0.658s] -- Detecting C compiler ABI info - done
+[0.692s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.695s] -- Detecting C compile features
+[0.695s] -- Detecting C compile features - done
+[0.720s] -- Detecting CXX compiler ABI info
+[1.016s] -- Detecting CXX compiler ABI info - done
+[1.040s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.040s] -- Detecting CXX compile features
+[1.041s] -- Detecting CXX compile features - done
+[1.060s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.492s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[1.843s] -- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[2.353s] -- Added test 'copyright' to check source files copyright and LICENSE
+[2.357s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.359s] -- Configured 'flake8' exclude dirs and/or files: 
+[2.359s] -- Added test 'lint_cmake' to check CMake code style
+[2.360s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.363s] -- Added test 'xmllint' to check XML markup files
+[2.367s] -- Configuring done (2.3s)
+[2.375s] -- Generating done (0.0s)
+[2.383s] -- Build files have been written to: /home/luka/yolo_ws/build/yolobot_recognition
+[2.392s] Invoked command in '/home/luka/yolo_ws/build/yolobot_recognition' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/luka/yolo_ws/src/yolobot_recognition -DCMAKE_INSTALL_PREFIX=/home/luka/yolo_ws/install/yolobot_recognition
+[2.392s] Invoking command in '/home/luka/yolo_ws/build/yolobot_recognition': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_recognition -- -j4 -l4
+[2.571s] Invoked command in '/home/luka/yolo_ws/build/yolobot_recognition' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/luka/yolo_ws/build/yolobot_recognition -- -j4 -l4
+[2.572s] Invoking command in '/home/luka/yolo_ws/build/yolobot_recognition': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_recognition
+[2.587s] -- Install configuration: ""
+[2.587s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts
+[2.588s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts/.dockerignore
+[2.588s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts/yolov8_ros2_pt.py
+[2.588s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts/yolov8n.pt
+[2.597s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts/.gitattributes
+[2.597s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts/.gitignore
+[2.597s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//scripts/yolov8_ros2_subscriber.py
+[2.597s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//launch
+[2.597s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition//launch/launch_yolov8.launch.py
+[2.598s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/lib/yolobot_recognition/yolov8_ros2_pt.py
+[2.598s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/lib/yolobot_recognition/yolov8_ros2_subscriber.py
+[2.599s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/lib/yolobot_recognition/launch_yolov8.launch.py
+[2.599s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/ament_index/resource_index/package_run_dependencies/yolobot_recognition
+[2.599s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/ament_index/resource_index/parent_prefix_path/yolobot_recognition
+[2.599s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/environment/ament_prefix_path.sh
+[2.600s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/environment/ament_prefix_path.dsv
+[2.600s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/environment/path.sh
+[2.600s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/environment/path.dsv
+[2.600s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/local_setup.bash
+[2.601s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/local_setup.sh
+[2.601s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/local_setup.zsh
+[2.601s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/local_setup.dsv
+[2.601s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/package.dsv
+[2.601s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/ament_index/resource_index/packages/yolobot_recognition
+[2.601s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/cmake/yolobot_recognitionConfig.cmake
+[2.602s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/cmake/yolobot_recognitionConfig-version.cmake
+[2.602s] -- Installing: /home/luka/yolo_ws/install/yolobot_recognition/share/yolobot_recognition/package.xml
+[2.604s] Invoked command in '/home/luka/yolo_ws/build/yolobot_recognition' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/luka/yolo_ws/build/yolobot_recognition

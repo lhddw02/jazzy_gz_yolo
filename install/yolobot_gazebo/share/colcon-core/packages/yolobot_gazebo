@@ -1,0 +1,1 @@
+controller_manager:moveit_ros_planning_interface:rclpy:ros2_control:ros2_controllers:trajectory_msgs:xacro

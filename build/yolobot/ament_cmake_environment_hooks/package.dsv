@@ -1,0 +1,4 @@
+source;share/yolobot/local_setup.bash
+source;share/yolobot/local_setup.dsv
+source;share/yolobot/local_setup.sh
+source;share/yolobot/local_setup.zsh

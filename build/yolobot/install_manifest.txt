@@ -1,0 +1,15 @@
+/home/luka/yolo_ws/install/yolobot/share/ament_index/resource_index/package_run_dependencies/yolobot
+/home/luka/yolo_ws/install/yolobot/share/ament_index/resource_index/parent_prefix_path/yolobot
+/home/luka/yolo_ws/install/yolobot/share/yolobot/environment/ament_prefix_path.sh
+/home/luka/yolo_ws/install/yolobot/share/yolobot/environment/ament_prefix_path.dsv
+/home/luka/yolo_ws/install/yolobot/share/yolobot/environment/path.sh
+/home/luka/yolo_ws/install/yolobot/share/yolobot/environment/path.dsv
+/home/luka/yolo_ws/install/yolobot/share/yolobot/local_setup.bash
+/home/luka/yolo_ws/install/yolobot/share/yolobot/local_setup.sh
+/home/luka/yolo_ws/install/yolobot/share/yolobot/local_setup.zsh
+/home/luka/yolo_ws/install/yolobot/share/yolobot/local_setup.dsv
+/home/luka/yolo_ws/install/yolobot/share/yolobot/package.dsv
+/home/luka/yolo_ws/install/yolobot/share/ament_index/resource_index/packages/yolobot
+/home/luka/yolo_ws/install/yolobot/share/yolobot/cmake/yolobotConfig.cmake
+/home/luka/yolo_ws/install/yolobot/share/yolobot/cmake/yolobotConfig-version.cmake
+/home/luka/yolo_ws/install/yolobot/share/yolobot/package.xml

@@ -1,0 +1,915 @@
+[0.000000] (-) TimerEvent: {}
+[0.000540] (ros2_opencv) JobQueued: {'identifier': 'ros2_opencv', 'dependencies': OrderedDict()}
+[0.000610] (yolobot_gazebo) JobQueued: {'identifier': 'yolobot_gazebo', 'dependencies': OrderedDict()}
+[0.000636] (yolobot_gazebo_new) JobQueued: {'identifier': 'yolobot_gazebo_new', 'dependencies': OrderedDict()}
+[0.000654] (yolobot) JobQueued: {'identifier': 'yolobot', 'dependencies': OrderedDict({'yolobot_gazebo': '/home/luka/yolo_ws/install/yolobot_gazebo'})}
+[0.001220] (yolobot_gazebo) JobStarted: {'identifier': 'yolobot_gazebo'}
+[0.010263] (ros2_opencv) JobStarted: {'identifier': 'ros2_opencv'}
+[0.016492] (yolobot_gazebo_new) JobStarted: {'identifier': 'yolobot_gazebo_new'}
+[0.025490] (yolobot_gazebo) JobProgress: {'identifier': 'yolobot_gazebo', 'progress': 'cmake'}
+[0.026502] (yolobot_gazebo) JobProgress: {'identifier': 'yolobot_gazebo', 'progress': 'build'}
+[0.027703] (yolobot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/luka/yolo_ws/build/yolobot_gazebo', '--', '-j4', '-l4'], 'cwd': '/home/luka/yolo_ws/build/yolobot_gazebo', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'luka', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/luka', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/luka/yolo_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2144', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'COLORTERM': 'truecolor', '_CE_M': '', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'luka', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'luka', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/luka/anaconda3/condabin:/home/luka/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/luka/.local/bin:/home/luka/.local/bin', 'SESSION_MANAGER': 'local/luka-Lenovo-ideapad-330S-15IKB:@/tmp/.ICE-unix/2144,unix/luka-Lenovo-ideapad-330S-15IKB:/tmp/.ICE-unix/2144', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b6e86a6_320d_49b9_b881_92f55397ea8c', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RJS1I3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.130', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/luka/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/luka/yolo_ws/build/yolobot_gazebo', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/luka/anaconda3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.099967] (-) TimerEvent: {}
+[0.200264] (-) TimerEvent: {}
+[0.300558] (-) TimerEvent: {}
+[0.391084] (yolobot_gazebo) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.391917] (yolobot_gazebo) StdoutLine: {'line': b'-- Found moveit_ros_planning_interface: 2.12.3 (/opt/ros/jazzy/share/moveit_ros_planning_interface/cmake)\n'}
+[0.392082] (yolobot_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: date_time filesystem program_options system thread \n'}
+[0.392407] (yolobot_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[0.397854] (yolobot_gazebo) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[0.400644] (-) TimerEvent: {}
+[0.414763] (yolobot_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.434979] (yolobot_gazebo) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.500738] (-) TimerEvent: {}
+[0.601016] (-) TimerEvent: {}
+[0.701281] (-) TimerEvent: {}
+[0.802345] (-) TimerEvent: {}
+[0.888706] (yolobot_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: chrono date_time filesystem iostreams program_options regex serialization system thread \n'}
+[0.902438] (-) TimerEvent: {}
+[0.961417] (yolobot_gazebo) StdoutLine: {'line': b'-- Found parameter_traits: 0.5.0 (/opt/ros/jazzy/share/parameter_traits/cmake)\n'}
+[1.002528] (-) TimerEvent: {}
+[1.045866] (yolobot_gazebo) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[1.048588] (yolobot_gazebo) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.102625] (-) TimerEvent: {}
+[1.175336] (yolobot_gazebo) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.202686] (-) TimerEvent: {}
+[1.302963] (-) TimerEvent: {}
+[1.330211] (yolobot_gazebo) StdoutLine: {'line': b'-- Found rclcpp_lifecycle: 28.1.13 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)\n'}
+[1.403062] (-) TimerEvent: {}
+[1.404056] (yolobot_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: filesystem \n'}
+[1.503156] (-) TimerEvent: {}
+[1.505996] (yolobot_gazebo) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[1.603247] (-) TimerEvent: {}
+[1.703534] (-) TimerEvent: {}
+[1.767466] (yolobot_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread chrono \n'}
+[1.803626] (-) TimerEvent: {}
+[1.836121] (yolobot_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: thread system filesystem regex date_time program_options \n'}
+[1.870992] (yolobot_gazebo) StdoutLine: {'line': b'-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.83.0/BoostConfig.cmake (found version "1.83.0") found components: system filesystem date_time program_options thread \n'}
+[1.896916] (ros2_opencv) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/ros2_opencv', 'build', '--build-base', '/home/luka/yolo_ws/build/ros2_opencv/build', 'install', '--record', '/home/luka/yolo_ws/build/ros2_opencv/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/luka/yolo_ws/src/ros2_opencv', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'luka', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/luka', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/luka/yolo_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2144', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'COLORTERM': 'truecolor', '_CE_M': '', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'luka', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'luka', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/luka/anaconda3/condabin:/home/luka/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/luka/.local/bin:/home/luka/.local/bin', 'SESSION_MANAGER': 'local/luka-Lenovo-ideapad-330S-15IKB:@/tmp/.ICE-unix/2144,unix/luka-Lenovo-ideapad-330S-15IKB:/tmp/.ICE-unix/2144', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b6e86a6_320d_49b9_b881_92f55397ea8c', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RJS1I3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.130', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/luka/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/luka/yolo_ws/build/ros2_opencv', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/luka/anaconda3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/luka/yolo_ws/build/ros2_opencv/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[1.903718] (-) TimerEvent: {}
+[1.929715] (yolobot_gazebo) StdoutLine: {'line': b'-- Found rclpy: 7.1.6 (/opt/ros/jazzy/share/rclpy/cmake)\n'}
+[1.930121] (yolobot_gazebo) StdoutLine: {'line': b'-- Found ros2_control: 4.39.2 (/opt/ros/jazzy/share/ros2_control/cmake)\n'}
+[1.930629] (yolobot_gazebo) StdoutLine: {'line': b'-- Found ros2_controllers: 4.34.0 (/opt/ros/jazzy/share/ros2_controllers/cmake)\n'}
+[1.930990] (yolobot_gazebo) StdoutLine: {'line': b'-- Found controller_manager: 4.39.2 (/opt/ros/jazzy/share/controller_manager/cmake)\n'}
+[2.003806] (-) TimerEvent: {}
+[2.104102] (-) TimerEvent: {}
+[2.160116] (yolobot_gazebo) StdoutLine: {'line': b'-- Found xacro: 2.1.1 (/opt/ros/jazzy/share/xacro/cmake)\n'}
+[2.162617] (yolobot_gazebo) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.3 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[2.204199] (-) TimerEvent: {}
+[2.294252] (yolobot_gazebo) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[2.294650] (yolobot_gazebo) StdoutLine: {'line': b'-- Configured cppcheck include dirs: $<BUILD_INTERFACE:/home/luka/yolo_ws/src/yolobot_gazebo/include>\n'}
+[2.294888] (yolobot_gazebo) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[2.296317] (yolobot_gazebo) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[2.296561] (yolobot_gazebo) StdoutLine: {'line': b"-- Configured 'flake8' exclude dirs and/or files: \n"}
+[2.297180] (yolobot_gazebo) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[2.297791] (yolobot_gazebo) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[2.299295] (yolobot_gazebo) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[2.299545] (yolobot_gazebo) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[2.300141] (yolobot_gazebo) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[2.301287] (yolobot_gazebo) StdoutLine: {'line': b'-- Configuring done (2.2s)\n'}
+[2.304308] (-) TimerEvent: {}
+[2.326129] (yolobot_gazebo_new) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/yolobot_gazebo_new', 'build', '--build-base', '/home/luka/yolo_ws/build/yolobot_gazebo_new/build', 'install', '--record', '/home/luka/yolo_ws/build/yolobot_gazebo_new/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/luka/yolo_ws/src/yolobot_gazebo_new', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'luka', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/luka', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/luka/yolo_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2144', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'COLORTERM': 'truecolor', '_CE_M': '', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'luka', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'luka', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/luka/anaconda3/condabin:/home/luka/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/luka/.local/bin:/home/luka/.local/bin', 'SESSION_MANAGER': 'local/luka-Lenovo-ideapad-330S-15IKB:@/tmp/.ICE-unix/2144,unix/luka-Lenovo-ideapad-330S-15IKB:/tmp/.ICE-unix/2144', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b6e86a6_320d_49b9_b881_92f55397ea8c', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RJS1I3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.130', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/luka/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/luka/yolo_ws/build/yolobot_gazebo_new', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/luka/anaconda3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/luka/yolo_ws/build/yolobot_gazebo_new/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}, 'shell': False}
+[2.394117] (yolobot_gazebo) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[2.404369] (-) TimerEvent: {}
+[2.410290] (yolobot_gazebo) StdoutLine: {'line': b'-- Build files have been written to: /home/luka/yolo_ws/build/yolobot_gazebo\n'}
+[2.492011] (yolobot_gazebo) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/start_world_launch.dir/src/start_world_launch.cpp.o\x1b[0m\n'}
+[2.504461] (-) TimerEvent: {}
+[2.549928] (ros2_opencv) StdoutLine: {'line': b'running egg_info\n'}
+[2.592633] (ros2_opencv) StdoutLine: {'line': b'writing ../../build/ros2_opencv/ros2_opencv.egg-info/PKG-INFO\n'}
+[2.592994] (ros2_opencv) StdoutLine: {'line': b'writing dependency_links to ../../build/ros2_opencv/ros2_opencv.egg-info/dependency_links.txt\n'}
+[2.593280] (ros2_opencv) StdoutLine: {'line': b'writing entry points to ../../build/ros2_opencv/ros2_opencv.egg-info/entry_points.txt\n'}
+[2.593589] (ros2_opencv) StdoutLine: {'line': b'writing requirements to ../../build/ros2_opencv/ros2_opencv.egg-info/requires.txt\n'}
+[2.593850] (ros2_opencv) StdoutLine: {'line': b'writing top-level names to ../../build/ros2_opencv/ros2_opencv.egg-info/top_level.txt\n'}
+[2.596380] (yolobot_gazebo) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable start_world_launch\x1b[0m\n'}
+[2.604557] (-) TimerEvent: {}
+[2.704881] (-) TimerEvent: {}
+[2.731294] (ros2_opencv) StdoutLine: {'line': b"reading manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'\n"}
+[2.732698] (ros2_opencv) StdoutLine: {'line': b"writing manifest file '../../build/ros2_opencv/ros2_opencv.egg-info/SOURCES.txt'\n"}
+[2.733029] (ros2_opencv) StdoutLine: {'line': b'running build\n'}
+[2.733184] (ros2_opencv) StdoutLine: {'line': b'running build_py\n'}
+[2.733566] (ros2_opencv) StdoutLine: {'line': b'running install\n'}
+[2.749094] (ros2_opencv) StdoutLine: {'line': b'running install_lib\n'}
+[2.804986] (-) TimerEvent: {}
+[2.818941] (ros2_opencv) StdoutLine: {'line': b'running install_data\n'}
+[2.819235] (ros2_opencv) StdoutLine: {'line': b'running install_egg_info\n'}
+[2.891557] (ros2_opencv) StdoutLine: {'line': b"removing '/home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[2.891974] (ros2_opencv) StdoutLine: {'line': b'Copying ../../build/ros2_opencv/ros2_opencv.egg-info to /home/luka/yolo_ws/install/ros2_opencv/lib/python3.12/site-packages/ros2_opencv-0.0.0-py3.12.egg-info\n'}
+[2.893429] (ros2_opencv) StdoutLine: {'line': b'running install_scripts\n'}
+[2.905079] (-) TimerEvent: {}
+[2.921469] (yolobot_gazebo_new) StdoutLine: {'line': b'running egg_info\n'}
+[2.962826] (yolobot_gazebo_new) StdoutLine: {'line': b'writing ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/PKG-INFO\n'}
+[2.963164] (yolobot_gazebo_new) StdoutLine: {'line': b'writing dependency_links to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/dependency_links.txt\n'}
+[2.963443] (yolobot_gazebo_new) StdoutLine: {'line': b'writing entry points to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/entry_points.txt\n'}
+[2.963756] (yolobot_gazebo_new) StdoutLine: {'line': b'writing requirements to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/requires.txt\n'}
+[2.963999] (yolobot_gazebo_new) StdoutLine: {'line': b'writing top-level names to ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/top_level.txt\n'}
+[3.005185] (-) TimerEvent: {}
+[3.052184] (yolobot_gazebo_new) StdoutLine: {'line': b"reading manifest file '../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/SOURCES.txt'\n"}
+[3.053697] (yolobot_gazebo_new) StdoutLine: {'line': b"writing manifest file '../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info/SOURCES.txt'\n"}
+[3.053980] (yolobot_gazebo_new) StdoutLine: {'line': b'running build\n'}
+[3.054150] (yolobot_gazebo_new) StdoutLine: {'line': b'running build_py\n'}
+[3.054422] (yolobot_gazebo_new) StdoutLine: {'line': b'running install\n'}
+[3.065294] (yolobot_gazebo_new) StdoutLine: {'line': b'running install_lib\n'}
+[3.105285] (-) TimerEvent: {}
+[3.118158] (yolobot_gazebo_new) StdoutLine: {'line': b'running install_data\n'}
+[3.118390] (yolobot_gazebo_new) StdoutLine: {'line': b'running install_egg_info\n'}
+[3.192196] (yolobot_gazebo_new) StdoutLine: {'line': b"removing '/home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[3.193431] (yolobot_gazebo_new) StdoutLine: {'line': b'Copying ../../build/yolobot_gazebo_new/yolobot_gazebo_new.egg-info to /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/python3.12/site-packages/yolobot_gazebo_new-0.0.0-py3.12.egg-info\n'}
+[3.194086] (yolobot_gazebo_new) StdoutLine: {'line': b'running install_scripts\n'}
+[3.205376] (-) TimerEvent: {}
+[3.277108] (ros2_opencv) StdoutLine: {'line': b'Installing camera_publisher script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv\n'}
+[3.277419] (ros2_opencv) StdoutLine: {'line': b'Installing subscriber_image script to /home/luka/yolo_ws/install/ros2_opencv/lib/ros2_opencv\n'}
+[3.277786] (ros2_opencv) StdoutLine: {'line': b"writing list of installed files to '/home/luka/yolo_ws/build/ros2_opencv/install.log'\n"}
+[3.305480] (-) TimerEvent: {}
+[3.330917] (ros2_opencv) CommandEnded: {'returncode': 0}
+[3.345382] (ros2_opencv) JobEnded: {'identifier': 'ros2_opencv', 'rc': 0}
+[3.405575] (-) TimerEvent: {}
+[3.464369] (yolobot_gazebo_new) StdoutLine: {'line': b'Installing yolobot_gazebo_new script to /home/luka/yolo_ws/install/yolobot_gazebo_new/lib/yolobot_gazebo_new\n'}
+[3.464809] (yolobot_gazebo_new) StdoutLine: {'line': b"writing list of installed files to '/home/luka/yolo_ws/build/yolobot_gazebo_new/install.log'\n"}
+[3.502940] (yolobot_gazebo_new) CommandEnded: {'returncode': 0}
+[3.505900] (-) TimerEvent: {}
+[3.512431] (yolobot_gazebo_new) JobEnded: {'identifier': 'yolobot_gazebo_new', 'rc': 0}
+[3.606028] (-) TimerEvent: {}
+[3.706256] (-) TimerEvent: {}
+[3.806530] (-) TimerEvent: {}
+[3.906761] (-) TimerEvent: {}
+[4.007019] (-) TimerEvent: {}
+[4.107273] (-) TimerEvent: {}
+[4.207535] (-) TimerEvent: {}
+[4.307814] (-) TimerEvent: {}
+[4.408077] (-) TimerEvent: {}
+[4.508354] (-) TimerEvent: {}
+[4.608610] (-) TimerEvent: {}
+[4.708892] (-) TimerEvent: {}
+[4.809143] (-) TimerEvent: {}
+[4.909365] (-) TimerEvent: {}
+[5.009649] (-) TimerEvent: {}
+[5.109907] (-) TimerEvent: {}
+[5.210156] (-) TimerEvent: {}
+[5.310367] (-) TimerEvent: {}
+[5.410644] (-) TimerEvent: {}
+[5.510875] (-) TimerEvent: {}
+[5.611128] (-) TimerEvent: {}
+[5.711396] (-) TimerEvent: {}
+[5.811652] (-) TimerEvent: {}
+[5.911928] (-) TimerEvent: {}
+[6.012190] (-) TimerEvent: {}
+[6.112478] (-) TimerEvent: {}
+[6.212728] (-) TimerEvent: {}
+[6.312983] (-) TimerEvent: {}
+[6.413219] (-) TimerEvent: {}
+[6.513482] (-) TimerEvent: {}
+[6.613710] (-) TimerEvent: {}
+[6.714328] (-) TimerEvent: {}
+[6.814639] (-) TimerEvent: {}
+[6.914909] (-) TimerEvent: {}
+[7.015425] (-) TimerEvent: {}
+[7.115714] (-) TimerEvent: {}
+[7.215975] (-) TimerEvent: {}
+[7.316274] (-) TimerEvent: {}
+[7.416587] (-) TimerEvent: {}
+[7.516816] (-) TimerEvent: {}
+[7.617039] (-) TimerEvent: {}
+[7.717275] (-) TimerEvent: {}
+[7.817529] (-) TimerEvent: {}
+[7.917772] (-) TimerEvent: {}
+[8.018008] (-) TimerEvent: {}
+[8.118284] (-) TimerEvent: {}
+[8.218536] (-) TimerEvent: {}
+[8.318793] (-) TimerEvent: {}
+[8.419025] (-) TimerEvent: {}
+[8.519257] (-) TimerEvent: {}
+[8.619520] (-) TimerEvent: {}
+[8.719720] (-) TimerEvent: {}
+[8.819947] (-) TimerEvent: {}
+[8.920216] (-) TimerEvent: {}
+[9.020475] (-) TimerEvent: {}
+[9.120719] (-) TimerEvent: {}
+[9.220974] (-) TimerEvent: {}
+[9.321248] (-) TimerEvent: {}
+[9.421485] (-) TimerEvent: {}
+[9.521715] (-) TimerEvent: {}
+[9.621956] (-) TimerEvent: {}
+[9.722219] (-) TimerEvent: {}
+[9.822467] (-) TimerEvent: {}
+[9.922713] (-) TimerEvent: {}
+[10.022958] (-) TimerEvent: {}
+[10.123189] (-) TimerEvent: {}
+[10.223437] (-) TimerEvent: {}
+[10.323692] (-) TimerEvent: {}
+[10.423949] (-) TimerEvent: {}
+[10.524213] (-) TimerEvent: {}
+[10.624490] (-) TimerEvent: {}
+[10.724750] (-) TimerEvent: {}
+[10.824999] (-) TimerEvent: {}
+[10.925263] (-) TimerEvent: {}
+[11.025541] (-) TimerEvent: {}
+[11.125817] (-) TimerEvent: {}
+[11.226081] (-) TimerEvent: {}
+[11.328375] (-) TimerEvent: {}
+[11.428652] (-) TimerEvent: {}
+[11.528917] (-) TimerEvent: {}
+[11.629206] (-) TimerEvent: {}
+[11.729477] (-) TimerEvent: {}
+[11.829748] (-) TimerEvent: {}
+[11.930020] (-) TimerEvent: {}
+[12.030276] (-) TimerEvent: {}
+[12.130535] (-) TimerEvent: {}
+[12.230820] (-) TimerEvent: {}
+[12.331077] (-) TimerEvent: {}
+[12.431354] (-) TimerEvent: {}
+[12.531624] (-) TimerEvent: {}
+[12.631898] (-) TimerEvent: {}
+[12.732153] (-) TimerEvent: {}
+[12.832437] (-) TimerEvent: {}
+[12.932692] (-) TimerEvent: {}
+[13.032965] (-) TimerEvent: {}
+[13.133217] (-) TimerEvent: {}
+[13.233494] (-) TimerEvent: {}
+[13.333782] (-) TimerEvent: {}
+[13.434068] (-) TimerEvent: {}
+[13.535446] (-) TimerEvent: {}
+[13.635694] (-) TimerEvent: {}
+[13.735965] (-) TimerEvent: {}
+[13.836223] (-) TimerEvent: {}
+[13.936463] (-) TimerEvent: {}
+[14.036716] (-) TimerEvent: {}
+[14.136972] (-) TimerEvent: {}
+[14.237209] (-) TimerEvent: {}
+[14.337456] (-) TimerEvent: {}
+[14.437700] (-) TimerEvent: {}
+[14.537956] (-) TimerEvent: {}
+[14.638191] (-) TimerEvent: {}
+[14.738439] (-) TimerEvent: {}
+[14.838669] (-) TimerEvent: {}
+[14.938937] (-) TimerEvent: {}
+[15.039170] (-) TimerEvent: {}
+[15.139361] (-) TimerEvent: {}
+[15.239645] (-) TimerEvent: {}
+[15.339931] (-) TimerEvent: {}
+[15.440178] (-) TimerEvent: {}
+[15.540423] (-) TimerEvent: {}
+[15.640665] (-) TimerEvent: {}
+[15.740908] (-) TimerEvent: {}
+[15.841203] (-) TimerEvent: {}
+[15.941438] (-) TimerEvent: {}
+[16.041670] (-) TimerEvent: {}
+[16.141912] (-) TimerEvent: {}
+[16.242151] (-) TimerEvent: {}
+[16.342375] (-) TimerEvent: {}
+[16.442605] (-) TimerEvent: {}
+[16.542849] (-) TimerEvent: {}
+[16.643109] (-) TimerEvent: {}
+[16.743347] (-) TimerEvent: {}
+[16.843600] (-) TimerEvent: {}
+[16.943853] (-) TimerEvent: {}
+[17.044122] (-) TimerEvent: {}
+[17.144351] (-) TimerEvent: {}
+[17.244626] (-) TimerEvent: {}
+[17.344864] (-) TimerEvent: {}
+[17.445108] (-) TimerEvent: {}
+[17.545361] (-) TimerEvent: {}
+[17.647887] (-) TimerEvent: {}
+[17.748164] (-) TimerEvent: {}
+[17.848447] (-) TimerEvent: {}
+[17.948707] (-) TimerEvent: {}
+[18.048976] (-) TimerEvent: {}
+[18.149204] (-) TimerEvent: {}
+[18.249442] (-) TimerEvent: {}
+[18.349702] (-) TimerEvent: {}
+[18.449935] (-) TimerEvent: {}
+[18.550178] (-) TimerEvent: {}
+[18.650435] (-) TimerEvent: {}
+[18.750706] (-) TimerEvent: {}
+[18.850953] (-) TimerEvent: {}
+[18.951219] (-) TimerEvent: {}
+[19.051468] (-) TimerEvent: {}
+[19.151722] (-) TimerEvent: {}
+[19.251987] (-) TimerEvent: {}
+[19.352222] (-) TimerEvent: {}
+[19.452478] (-) TimerEvent: {}
+[19.552757] (-) TimerEvent: {}
+[19.653007] (-) TimerEvent: {}
+[19.753233] (-) TimerEvent: {}
+[19.853501] (-) TimerEvent: {}
+[19.953738] (-) TimerEvent: {}
+[20.053966] (-) TimerEvent: {}
+[20.154205] (-) TimerEvent: {}
+[20.254404] (-) TimerEvent: {}
+[20.354681] (-) TimerEvent: {}
+[20.454906] (-) TimerEvent: {}
+[20.555141] (-) TimerEvent: {}
+[20.655363] (-) TimerEvent: {}
+[20.755617] (-) TimerEvent: {}
+[20.855898] (-) TimerEvent: {}
+[20.956128] (-) TimerEvent: {}
+[21.056377] (-) TimerEvent: {}
+[21.156641] (-) TimerEvent: {}
+[21.256908] (-) TimerEvent: {}
+[21.357136] (-) TimerEvent: {}
+[21.457379] (-) TimerEvent: {}
+[21.557630] (-) TimerEvent: {}
+[21.657885] (-) TimerEvent: {}
+[21.758128] (-) TimerEvent: {}
+[21.858378] (-) TimerEvent: {}
+[21.958625] (-) TimerEvent: {}
+[22.058874] (-) TimerEvent: {}
+[22.159141] (-) TimerEvent: {}
+[22.259360] (-) TimerEvent: {}
+[22.359590] (-) TimerEvent: {}
+[22.459849] (-) TimerEvent: {}
+[22.560120] (-) TimerEvent: {}
+[22.660392] (-) TimerEvent: {}
+[22.760668] (-) TimerEvent: {}
+[22.860925] (-) TimerEvent: {}
+[22.961154] (-) TimerEvent: {}
+[23.061371] (-) TimerEvent: {}
+[23.161611] (-) TimerEvent: {}
+[23.261859] (-) TimerEvent: {}
+[23.362096] (-) TimerEvent: {}
+[23.462351] (-) TimerEvent: {}
+[23.562608] (-) TimerEvent: {}
+[23.662898] (-) TimerEvent: {}
+[23.764519] (-) TimerEvent: {}
+[23.864816] (-) TimerEvent: {}
+[23.965041] (-) TimerEvent: {}
+[24.065306] (-) TimerEvent: {}
+[24.165570] (-) TimerEvent: {}
+[24.265815] (-) TimerEvent: {}
+[24.366054] (-) TimerEvent: {}
+[24.466344] (-) TimerEvent: {}
+[24.566565] (-) TimerEvent: {}
+[24.666815] (-) TimerEvent: {}
+[24.767060] (-) TimerEvent: {}
+[24.867345] (-) TimerEvent: {}
+[24.967591] (-) TimerEvent: {}
+[25.067834] (-) TimerEvent: {}
+[25.168066] (-) TimerEvent: {}
+[25.268324] (-) TimerEvent: {}
+[25.368587] (-) TimerEvent: {}
+[25.468816] (-) TimerEvent: {}
+[25.569385] (-) TimerEvent: {}
+[25.669685] (-) TimerEvent: {}
+[25.769970] (-) TimerEvent: {}
+[25.870271] (-) TimerEvent: {}
+[25.970525] (-) TimerEvent: {}
+[26.070793] (-) TimerEvent: {}
+[26.171032] (-) TimerEvent: {}
+[26.271273] (-) TimerEvent: {}
+[26.371513] (-) TimerEvent: {}
+[26.471802] (-) TimerEvent: {}
+[26.572034] (-) TimerEvent: {}
+[26.672276] (-) TimerEvent: {}
+[26.772518] (-) TimerEvent: {}
+[26.872778] (-) TimerEvent: {}
+[26.973007] (-) TimerEvent: {}
+[27.073261] (-) TimerEvent: {}
+[27.173519] (-) TimerEvent: {}
+[27.273823] (-) TimerEvent: {}
+[27.374062] (-) TimerEvent: {}
+[27.474276] (-) TimerEvent: {}
+[27.574539] (-) TimerEvent: {}
+[27.674793] (-) TimerEvent: {}
+[27.775072] (-) TimerEvent: {}
+[27.875339] (-) TimerEvent: {}
+[27.975593] (-) TimerEvent: {}
+[28.075864] (-) TimerEvent: {}
+[28.176124] (-) TimerEvent: {}
+[28.276362] (-) TimerEvent: {}
+[28.376636] (-) TimerEvent: {}
+[28.476901] (-) TimerEvent: {}
+[28.577197] (-) TimerEvent: {}
+[28.677432] (-) TimerEvent: {}
+[28.777718] (-) TimerEvent: {}
+[28.877961] (-) TimerEvent: {}
+[28.978196] (-) TimerEvent: {}
+[29.078445] (-) TimerEvent: {}
+[29.178721] (-) TimerEvent: {}
+[29.278958] (-) TimerEvent: {}
+[29.379184] (-) TimerEvent: {}
+[29.479438] (-) TimerEvent: {}
+[29.579679] (-) TimerEvent: {}
+[29.679950] (-) TimerEvent: {}
+[29.780178] (-) TimerEvent: {}
+[29.880450] (-) TimerEvent: {}
+[29.980675] (-) TimerEvent: {}
+[30.080944] (-) TimerEvent: {}
+[30.181199] (-) TimerEvent: {}
+[30.281444] (-) TimerEvent: {}
+[30.381686] (-) TimerEvent: {}
+[30.481922] (-) TimerEvent: {}
+[30.582202] (-) TimerEvent: {}
+[30.682467] (-) TimerEvent: {}
+[30.782719] (-) TimerEvent: {}
+[30.882973] (-) TimerEvent: {}
+[30.983234] (-) TimerEvent: {}
+[31.083476] (-) TimerEvent: {}
+[31.183717] (-) TimerEvent: {}
+[31.283979] (-) TimerEvent: {}
+[31.384211] (-) TimerEvent: {}
+[31.484470] (-) TimerEvent: {}
+[31.584702] (-) TimerEvent: {}
+[31.684954] (-) TimerEvent: {}
+[31.785211] (-) TimerEvent: {}
+[31.885486] (-) TimerEvent: {}
+[31.985714] (-) TimerEvent: {}
+[32.085950] (-) TimerEvent: {}
+[32.186189] (-) TimerEvent: {}
+[32.286442] (-) TimerEvent: {}
+[32.386681] (-) TimerEvent: {}
+[32.486908] (-) TimerEvent: {}
+[32.587134] (-) TimerEvent: {}
+[32.687374] (-) TimerEvent: {}
+[32.787611] (-) TimerEvent: {}
+[32.887888] (-) TimerEvent: {}
+[32.988119] (-) TimerEvent: {}
+[33.088359] (-) TimerEvent: {}
+[33.188608] (-) TimerEvent: {}
+[33.288839] (-) TimerEvent: {}
+[33.389076] (-) TimerEvent: {}
+[33.489325] (-) TimerEvent: {}
+[33.589562] (-) TimerEvent: {}
+[33.689799] (-) TimerEvent: {}
+[33.790094] (-) TimerEvent: {}
+[33.890336] (-) TimerEvent: {}
+[33.990602] (-) TimerEvent: {}
+[34.090837] (-) TimerEvent: {}
+[34.191118] (-) TimerEvent: {}
+[34.291351] (-) TimerEvent: {}
+[34.391598] (-) TimerEvent: {}
+[34.491842] (-) TimerEvent: {}
+[34.592073] (-) TimerEvent: {}
+[34.692319] (-) TimerEvent: {}
+[34.792567] (-) TimerEvent: {}
+[34.892829] (-) TimerEvent: {}
+[34.993083] (-) TimerEvent: {}
+[35.093356] (-) TimerEvent: {}
+[35.193593] (-) TimerEvent: {}
+[35.293814] (-) TimerEvent: {}
+[35.394058] (-) TimerEvent: {}
+[35.494289] (-) TimerEvent: {}
+[35.594553] (-) TimerEvent: {}
+[35.694779] (-) TimerEvent: {}
+[35.795009] (-) TimerEvent: {}
+[35.895252] (-) TimerEvent: {}
+[35.995507] (-) TimerEvent: {}
+[36.095821] (-) TimerEvent: {}
+[36.196052] (-) TimerEvent: {}
+[36.296345] (-) TimerEvent: {}
+[36.396592] (-) TimerEvent: {}
+[36.496848] (-) TimerEvent: {}
+[36.597123] (-) TimerEvent: {}
+[36.697389] (-) TimerEvent: {}
+[36.797616] (-) TimerEvent: {}
+[36.897855] (-) TimerEvent: {}
+[36.998137] (-) TimerEvent: {}
+[37.098378] (-) TimerEvent: {}
+[37.198629] (-) TimerEvent: {}
+[37.298871] (-) TimerEvent: {}
+[37.399117] (-) TimerEvent: {}
+[37.499354] (-) TimerEvent: {}
+[37.599591] (-) TimerEvent: {}
+[37.699816] (-) TimerEvent: {}
+[37.800043] (-) TimerEvent: {}
+[37.900271] (-) TimerEvent: {}
+[38.000531] (-) TimerEvent: {}
+[38.100771] (-) TimerEvent: {}
+[38.200998] (-) TimerEvent: {}
+[38.301240] (-) TimerEvent: {}
+[38.401515] (-) TimerEvent: {}
+[38.501760] (-) TimerEvent: {}
+[38.601999] (-) TimerEvent: {}
+[38.702222] (-) TimerEvent: {}
+[38.802479] (-) TimerEvent: {}
+[38.902747] (-) TimerEvent: {}
+[39.003023] (-) TimerEvent: {}
+[39.103304] (-) TimerEvent: {}
+[39.203559] (-) TimerEvent: {}
+[39.303817] (-) TimerEvent: {}
+[39.404086] (-) TimerEvent: {}
+[39.504353] (-) TimerEvent: {}
+[39.604603] (-) TimerEvent: {}
+[39.704832] (-) TimerEvent: {}
+[39.805073] (-) TimerEvent: {}
+[39.905336] (-) TimerEvent: {}
+[40.005557] (-) TimerEvent: {}
+[40.105805] (-) TimerEvent: {}
+[40.206061] (-) TimerEvent: {}
+[40.306346] (-) TimerEvent: {}
+[40.406571] (-) TimerEvent: {}
+[40.506831] (-) TimerEvent: {}
+[40.607058] (-) TimerEvent: {}
+[40.707298] (-) TimerEvent: {}
+[40.807557] (-) TimerEvent: {}
+[40.907791] (-) TimerEvent: {}
+[41.008039] (-) TimerEvent: {}
+[41.108250] (-) TimerEvent: {}
+[41.208547] (-) TimerEvent: {}
+[41.308805] (-) TimerEvent: {}
+[41.409076] (-) TimerEvent: {}
+[41.509350] (-) TimerEvent: {}
+[41.609621] (-) TimerEvent: {}
+[41.709877] (-) TimerEvent: {}
+[41.810172] (-) TimerEvent: {}
+[41.910441] (-) TimerEvent: {}
+[42.010712] (-) TimerEvent: {}
+[42.110983] (-) TimerEvent: {}
+[42.211243] (-) TimerEvent: {}
+[42.311501] (-) TimerEvent: {}
+[42.411771] (-) TimerEvent: {}
+[42.512041] (-) TimerEvent: {}
+[42.612318] (-) TimerEvent: {}
+[42.712567] (-) TimerEvent: {}
+[42.812851] (-) TimerEvent: {}
+[42.913109] (-) TimerEvent: {}
+[43.013375] (-) TimerEvent: {}
+[43.113635] (-) TimerEvent: {}
+[43.213920] (-) TimerEvent: {}
+[43.314157] (-) TimerEvent: {}
+[43.414360] (-) TimerEvent: {}
+[43.514611] (-) TimerEvent: {}
+[43.614845] (-) TimerEvent: {}
+[43.716006] (-) TimerEvent: {}
+[43.816254] (-) TimerEvent: {}
+[43.916505] (-) TimerEvent: {}
+[44.016750] (-) TimerEvent: {}
+[44.117002] (-) TimerEvent: {}
+[44.217217] (-) TimerEvent: {}
+[44.317450] (-) TimerEvent: {}
+[44.417715] (-) TimerEvent: {}
+[44.518097] (-) TimerEvent: {}
+[44.618354] (-) TimerEvent: {}
+[44.718594] (-) TimerEvent: {}
+[44.818845] (-) TimerEvent: {}
+[44.919101] (-) TimerEvent: {}
+[45.019356] (-) TimerEvent: {}
+[45.119629] (-) TimerEvent: {}
+[45.220564] (-) TimerEvent: {}
+[45.320821] (-) TimerEvent: {}
+[45.421094] (-) TimerEvent: {}
+[45.521374] (-) TimerEvent: {}
+[45.621626] (-) TimerEvent: {}
+[45.721877] (-) TimerEvent: {}
+[45.822153] (-) TimerEvent: {}
+[45.922425] (-) TimerEvent: {}
+[46.022694] (-) TimerEvent: {}
+[46.123194] (-) TimerEvent: {}
+[46.224022] (-) TimerEvent: {}
+[46.324259] (-) TimerEvent: {}
+[46.424504] (-) TimerEvent: {}
+[46.524725] (-) TimerEvent: {}
+[46.624984] (-) TimerEvent: {}
+[46.725239] (-) TimerEvent: {}
+[46.825492] (-) TimerEvent: {}
+[46.925774] (-) TimerEvent: {}
+[47.026077] (-) TimerEvent: {}
+[47.126350] (-) TimerEvent: {}
+[47.226608] (-) TimerEvent: {}
+[47.327012] (-) TimerEvent: {}
+[47.427393] (-) TimerEvent: {}
+[47.527724] (-) TimerEvent: {}
+[47.628808] (-) TimerEvent: {}
+[47.729353] (-) TimerEvent: {}
+[47.829632] (-) TimerEvent: {}
+[47.929905] (-) TimerEvent: {}
+[48.030188] (-) TimerEvent: {}
+[48.130488] (-) TimerEvent: {}
+[48.230779] (-) TimerEvent: {}
+[48.331040] (-) TimerEvent: {}
+[48.431345] (-) TimerEvent: {}
+[48.531609] (-) TimerEvent: {}
+[48.631882] (-) TimerEvent: {}
+[48.732157] (-) TimerEvent: {}
+[48.832431] (-) TimerEvent: {}
+[48.932686] (-) TimerEvent: {}
+[49.032954] (-) TimerEvent: {}
+[49.133206] (-) TimerEvent: {}
+[49.233499] (-) TimerEvent: {}
+[49.334447] (-) TimerEvent: {}
+[49.438377] (-) TimerEvent: {}
+[49.538700] (-) TimerEvent: {}
+[49.639005] (-) TimerEvent: {}
+[49.739248] (-) TimerEvent: {}
+[49.839931] (-) TimerEvent: {}
+[49.940491] (-) TimerEvent: {}
+[50.040789] (-) TimerEvent: {}
+[50.141018] (-) TimerEvent: {}
+[50.241238] (-) TimerEvent: {}
+[50.341469] (-) TimerEvent: {}
+[50.441776] (-) TimerEvent: {}
+[50.542042] (-) TimerEvent: {}
+[50.642288] (-) TimerEvent: {}
+[50.742629] (-) TimerEvent: {}
+[50.842863] (-) TimerEvent: {}
+[50.943136] (-) TimerEvent: {}
+[51.043374] (-) TimerEvent: {}
+[51.143608] (-) TimerEvent: {}
+[51.243833] (-) TimerEvent: {}
+[51.344082] (-) TimerEvent: {}
+[51.444333] (-) TimerEvent: {}
+[51.544594] (-) TimerEvent: {}
+[51.644837] (-) TimerEvent: {}
+[51.745098] (-) TimerEvent: {}
+[51.845350] (-) TimerEvent: {}
+[51.946275] (-) TimerEvent: {}
+[52.046610] (-) TimerEvent: {}
+[52.146906] (-) TimerEvent: {}
+[52.247149] (-) TimerEvent: {}
+[52.347376] (-) TimerEvent: {}
+[52.447674] (-) TimerEvent: {}
+[52.547938] (-) TimerEvent: {}
+[52.648162] (-) TimerEvent: {}
+[52.748427] (-) TimerEvent: {}
+[52.848652] (-) TimerEvent: {}
+[52.948892] (-) TimerEvent: {}
+[53.049123] (-) TimerEvent: {}
+[53.149381] (-) TimerEvent: {}
+[53.249625] (-) TimerEvent: {}
+[53.349879] (-) TimerEvent: {}
+[53.450113] (-) TimerEvent: {}
+[53.550360] (-) TimerEvent: {}
+[53.650690] (-) TimerEvent: {}
+[53.751462] (-) TimerEvent: {}
+[53.851764] (-) TimerEvent: {}
+[53.952009] (-) TimerEvent: {}
+[54.052268] (-) TimerEvent: {}
+[54.152523] (-) TimerEvent: {}
+[54.252754] (-) TimerEvent: {}
+[54.352999] (-) TimerEvent: {}
+[54.453247] (-) TimerEvent: {}
+[54.553506] (-) TimerEvent: {}
+[54.653778] (-) TimerEvent: {}
+[54.754007] (-) TimerEvent: {}
+[54.854275] (-) TimerEvent: {}
+[54.954533] (-) TimerEvent: {}
+[55.054799] (-) TimerEvent: {}
+[55.155023] (-) TimerEvent: {}
+[55.255264] (-) TimerEvent: {}
+[55.355511] (-) TimerEvent: {}
+[55.455742] (-) TimerEvent: {}
+[55.555970] (-) TimerEvent: {}
+[55.656198] (-) TimerEvent: {}
+[55.756461] (-) TimerEvent: {}
+[55.856694] (-) TimerEvent: {}
+[55.956950] (-) TimerEvent: {}
+[56.057184] (-) TimerEvent: {}
+[56.157460] (-) TimerEvent: {}
+[56.257688] (-) TimerEvent: {}
+[56.357919] (-) TimerEvent: {}
+[56.458942] (-) TimerEvent: {}
+[56.561577] (-) TimerEvent: {}
+[56.662118] (-) TimerEvent: {}
+[56.762365] (-) TimerEvent: {}
+[56.862599] (-) TimerEvent: {}
+[56.962873] (-) TimerEvent: {}
+[57.063806] (-) TimerEvent: {}
+[57.164183] (-) TimerEvent: {}
+[57.264454] (-) TimerEvent: {}
+[57.364736] (-) TimerEvent: {}
+[57.464990] (-) TimerEvent: {}
+[57.565298] (-) TimerEvent: {}
+[57.665566] (-) TimerEvent: {}
+[57.765834] (-) TimerEvent: {}
+[57.866071] (-) TimerEvent: {}
+[57.966357] (-) TimerEvent: {}
+[58.066623] (-) TimerEvent: {}
+[58.166855] (-) TimerEvent: {}
+[58.267841] (-) TimerEvent: {}
+[58.368740] (-) TimerEvent: {}
+[58.470715] (-) TimerEvent: {}
+[58.571012] (-) TimerEvent: {}
+[58.671282] (-) TimerEvent: {}
+[58.771537] (-) TimerEvent: {}
+[58.871778] (-) TimerEvent: {}
+[58.972024] (-) TimerEvent: {}
+[59.072276] (-) TimerEvent: {}
+[59.172513] (-) TimerEvent: {}
+[59.272746] (-) TimerEvent: {}
+[59.373032] (-) TimerEvent: {}
+[59.474474] (-) TimerEvent: {}
+[59.574739] (-) TimerEvent: {}
+[59.675030] (-) TimerEvent: {}
+[59.775334] (-) TimerEvent: {}
+[59.875576] (-) TimerEvent: {}
+[59.975869] (-) TimerEvent: {}
+[60.076143] (-) TimerEvent: {}
+[60.176434] (-) TimerEvent: {}
+[60.276714] (-) TimerEvent: {}
+[60.378406] (-) TimerEvent: {}
+[60.478708] (-) TimerEvent: {}
+[60.578985] (-) TimerEvent: {}
+[60.679424] (-) TimerEvent: {}
+[60.782188] (-) TimerEvent: {}
+[60.882466] (-) TimerEvent: {}
+[60.982736] (-) TimerEvent: {}
+[61.082964] (-) TimerEvent: {}
+[61.183203] (-) TimerEvent: {}
+[61.283926] (-) TimerEvent: {}
+[61.384252] (-) TimerEvent: {}
+[61.485547] (-) TimerEvent: {}
+[61.585785] (-) TimerEvent: {}
+[61.687219] (-) TimerEvent: {}
+[61.787556] (-) TimerEvent: {}
+[61.887844] (-) TimerEvent: {}
+[61.988118] (-) TimerEvent: {}
+[62.088429] (-) TimerEvent: {}
+[62.188722] (-) TimerEvent: {}
+[62.289049] (-) TimerEvent: {}
+[62.389391] (-) TimerEvent: {}
+[62.489619] (-) TimerEvent: {}
+[62.589861] (-) TimerEvent: {}
+[62.690169] (-) TimerEvent: {}
+[62.790372] (-) TimerEvent: {}
+[62.890674] (-) TimerEvent: {}
+[62.991394] (-) TimerEvent: {}
+[63.091742] (-) TimerEvent: {}
+[63.192006] (-) TimerEvent: {}
+[63.292255] (-) TimerEvent: {}
+[63.392500] (-) TimerEvent: {}
+[63.492733] (-) TimerEvent: {}
+[63.592976] (-) TimerEvent: {}
+[63.693279] (-) TimerEvent: {}
+[63.793551] (-) TimerEvent: {}
+[63.893777] (-) TimerEvent: {}
+[63.994011] (-) TimerEvent: {}
+[64.094252] (-) TimerEvent: {}
+[64.194536] (-) TimerEvent: {}
+[64.294801] (-) TimerEvent: {}
+[64.395065] (-) TimerEvent: {}
+[64.495433] (-) TimerEvent: {}
+[64.596698] (-) TimerEvent: {}
+[64.697268] (-) TimerEvent: {}
+[64.797663] (-) TimerEvent: {}
+[64.898481] (-) TimerEvent: {}
+[64.998779] (-) TimerEvent: {}
+[65.100017] (-) TimerEvent: {}
+[65.200424] (-) TimerEvent: {}
+[65.300762] (-) TimerEvent: {}
+[65.401101] (-) TimerEvent: {}
+[65.501376] (-) TimerEvent: {}
+[65.601658] (-) TimerEvent: {}
+[65.702010] (-) TimerEvent: {}
+[65.802322] (-) TimerEvent: {}
+[65.902631] (-) TimerEvent: {}
+[66.003253] (-) TimerEvent: {}
+[66.103551] (-) TimerEvent: {}
+[66.203843] (-) TimerEvent: {}
+[66.304137] (-) TimerEvent: {}
+[66.404444] (-) TimerEvent: {}
+[66.504741] (-) TimerEvent: {}
+[66.605044] (-) TimerEvent: {}
+[66.705372] (-) TimerEvent: {}
+[66.805647] (-) TimerEvent: {}
+[66.905894] (-) TimerEvent: {}
+[67.006129] (-) TimerEvent: {}
+[67.106359] (-) TimerEvent: {}
+[67.206616] (-) TimerEvent: {}
+[67.306864] (-) TimerEvent: {}
+[67.407101] (-) TimerEvent: {}
+[67.507369] (-) TimerEvent: {}
+[67.607619] (-) TimerEvent: {}
+[67.707866] (-) TimerEvent: {}
+[67.808103] (-) TimerEvent: {}
+[67.908354] (-) TimerEvent: {}
+[68.008615] (-) TimerEvent: {}
+[68.109528] (-) TimerEvent: {}
+[68.209767] (-) TimerEvent: {}
+[68.310010] (-) TimerEvent: {}
+[68.410244] (-) TimerEvent: {}
+[68.510523] (-) TimerEvent: {}
+[68.610754] (-) TimerEvent: {}
+[68.711007] (-) TimerEvent: {}
+[68.811245] (-) TimerEvent: {}
+[68.911512] (-) TimerEvent: {}
+[69.011763] (-) TimerEvent: {}
+[69.112007] (-) TimerEvent: {}
+[69.212334] (-) TimerEvent: {}
+[69.313527] (-) TimerEvent: {}
+[69.413784] (-) TimerEvent: {}
+[69.514079] (-) TimerEvent: {}
+[69.616480] (-) TimerEvent: {}
+[69.718527] (-) TimerEvent: {}
+[69.818805] (-) TimerEvent: {}
+[69.919488] (-) TimerEvent: {}
+[70.019806] (-) TimerEvent: {}
+[70.121270] (-) TimerEvent: {}
+[70.221568] (-) TimerEvent: {}
+[70.321845] (-) TimerEvent: {}
+[70.422108] (-) TimerEvent: {}
+[70.522374] (-) TimerEvent: {}
+[70.622633] (-) TimerEvent: {}
+[70.722945] (-) TimerEvent: {}
+[70.823189] (-) TimerEvent: {}
+[70.923426] (-) TimerEvent: {}
+[71.024129] (-) TimerEvent: {}
+[71.124954] (-) TimerEvent: {}
+[71.227479] (-) TimerEvent: {}
+[71.328875] (-) TimerEvent: {}
+[71.429139] (-) TimerEvent: {}
+[71.529419] (-) TimerEvent: {}
+[71.629694] (-) TimerEvent: {}
+[71.729977] (-) TimerEvent: {}
+[71.830247] (-) TimerEvent: {}
+[71.930538] (-) TimerEvent: {}
+[72.030793] (-) TimerEvent: {}
+[72.131070] (-) TimerEvent: {}
+[72.231360] (-) TimerEvent: {}
+[72.331637] (-) TimerEvent: {}
+[72.431972] (-) TimerEvent: {}
+[72.532215] (-) TimerEvent: {}
+[72.632422] (-) TimerEvent: {}
+[72.732661] (-) TimerEvent: {}
+[72.832890] (-) TimerEvent: {}
+[72.933149] (-) TimerEvent: {}
+[73.033378] (-) TimerEvent: {}
+[73.133606] (-) TimerEvent: {}
+[73.233872] (-) TimerEvent: {}
+[73.334098] (-) TimerEvent: {}
+[73.434362] (-) TimerEvent: {}
+[73.534653] (-) TimerEvent: {}
+[73.635736] (-) TimerEvent: {}
+[73.736508] (-) TimerEvent: {}
+[73.837593] (-) TimerEvent: {}
+[73.937883] (-) TimerEvent: {}
+[74.038228] (-) TimerEvent: {}
+[74.138478] (-) TimerEvent: {}
+[74.238748] (-) TimerEvent: {}
+[74.338996] (-) TimerEvent: {}
+[74.439236] (-) TimerEvent: {}
+[74.539545] (-) TimerEvent: {}
+[74.639867] (-) TimerEvent: {}
+[74.740202] (-) TimerEvent: {}
+[74.840723] (-) TimerEvent: {}
+[74.941040] (-) TimerEvent: {}
+[75.041306] (-) TimerEvent: {}
+[75.141603] (-) TimerEvent: {}
+[75.241899] (-) TimerEvent: {}
+[75.342174] (-) TimerEvent: {}
+[75.442526] (-) TimerEvent: {}
+[75.542822] (-) TimerEvent: {}
+[75.643090] (-) TimerEvent: {}
+[75.743373] (-) TimerEvent: {}
+[75.843771] (-) TimerEvent: {}
+[75.944057] (-) TimerEvent: {}
+[76.044300] (-) TimerEvent: {}
+[76.144573] (-) TimerEvent: {}
+[76.244822] (-) TimerEvent: {}
+[76.345037] (-) TimerEvent: {}
+[76.445592] (-) TimerEvent: {}
+[76.545892] (-) TimerEvent: {}
+[76.646189] (-) TimerEvent: {}
+[76.746523] (-) TimerEvent: {}
+[76.846839] (-) TimerEvent: {}
+[76.947108] (-) TimerEvent: {}
+[77.047365] (-) TimerEvent: {}
+[77.147672] (-) TimerEvent: {}
+[77.247935] (-) TimerEvent: {}
+[77.348172] (-) TimerEvent: {}
+[77.448440] (-) TimerEvent: {}
+[77.548696] (-) TimerEvent: {}
+[77.649005] (-) TimerEvent: {}
+[77.749274] (-) TimerEvent: {}
+[77.850347] (-) TimerEvent: {}
+[77.950634] (-) TimerEvent: {}
+[78.050968] (-) TimerEvent: {}
+[78.151207] (-) TimerEvent: {}
+[78.251462] (-) TimerEvent: {}
+[78.351745] (-) TimerEvent: {}
+[78.451991] (-) TimerEvent: {}
+[78.552229] (-) TimerEvent: {}
+[78.652481] (-) TimerEvent: {}
+[78.752698] (-) TimerEvent: {}
+[78.852984] (-) TimerEvent: {}
+[78.953246] (-) TimerEvent: {}
+[79.053502] (-) TimerEvent: {}
+[79.153745] (-) TimerEvent: {}
+[79.254016] (-) TimerEvent: {}
+[79.354241] (-) TimerEvent: {}
+[79.454491] (-) TimerEvent: {}
+[79.554760] (-) TimerEvent: {}
+[79.655010] (-) TimerEvent: {}
+[79.755246] (-) TimerEvent: {}
+[79.855489] (-) TimerEvent: {}
+[79.955725] (-) TimerEvent: {}
+[80.055977] (-) TimerEvent: {}
+[80.156222] (-) TimerEvent: {}
+[80.256460] (-) TimerEvent: {}
+[80.356733] (-) TimerEvent: {}
+[80.456986] (-) TimerEvent: {}
+[80.557258] (-) TimerEvent: {}
+[80.637568] (yolobot_gazebo) StdoutLine: {'line': b'[100%] Built target start_world_launch\n'}
+[80.651765] (yolobot_gazebo) CommandEnded: {'returncode': 0}
+[80.652428] (yolobot_gazebo) JobProgress: {'identifier': 'yolobot_gazebo', 'progress': 'install'}
+[80.657393] (-) TimerEvent: {}
+[80.665670] (yolobot_gazebo) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/luka/yolo_ws/build/yolobot_gazebo'], 'cwd': '/home/luka/yolo_ws/build/yolobot_gazebo', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'GZ_SIM_RESOURCE_PATH': '/opt/ros/jazzy/share', 'USER': 'luka', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/share/gz:/opt/ros/jazzy/opt/sdformat_vendor/share/gz:/opt/ros/jazzy/opt/gz_gui_vendor/share/gz:/opt/ros/jazzy/opt/gz_transport_vendor/share/gz:/opt/ros/jazzy/opt/gz_rendering_vendor/share/gz:/opt/ros/jazzy/opt/gz_plugin_vendor/share/gz:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/share/gz:/opt/ros/jazzy/opt/gz_msgs_vendor/share/gz:/opt/ros/jazzy/opt/gz_common_vendor/share/gz', 'XDG_SESSION_TYPE': 'wayland', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor/lib:/opt/ros/jazzy/opt/gz_sensors_vendor/lib:/opt/ros/jazzy/opt/gz_physics_vendor/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_gui_vendor/lib:/opt/ros/jazzy/opt/gz_transport_vendor/lib:/opt/ros/jazzy/opt/gz_rendering_vendor/lib:/opt/ros/jazzy/opt/gz_plugin_vendor/lib:/opt/ros/jazzy/opt/gz_fuel_tools_vendor/lib:/opt/ros/jazzy/opt/gz_msgs_vendor/lib:/opt/ros/jazzy/opt/gz_common_vendor/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_ogre_next_vendor/lib:/opt/ros/jazzy/opt/gz_dartsim_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/luka', 'CONDA_SHLVL': '0', 'OLDPWD': '/home/luka/yolo_ws/src', 'DESKTOP_SESSION': 'ubuntu', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'DBUS_STARTER_BUS_TYPE': 'session', 'SYSTEMD_EXEC_PID': '2144', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'COLORTERM': 'truecolor', '_CE_M': '', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'luka', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/app.slice/app-gnome\\x2dsession\\x2dmanager.slice/gnome-session-manager@ubuntu.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'luka', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', '_CE_CONDA': '', 'PATH': '/opt/ros/jazzy/opt/gz_msgs_vendor/bin:/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/opt/gz_ogre_next_vendor/bin:/opt/ros/jazzy/bin:/home/luka/anaconda3/condabin:/home/luka/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/luka/.local/bin:/home/luka/.local/bin', 'SESSION_MANAGER': 'local/luka-Lenovo-ideapad-330S-15IKB:@/tmp/.ICE-unix/2144,unix/luka-Lenovo-ideapad-330S-15IKB:/tmp/.ICE-unix/2144', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/8b6e86a6_320d_49b9_b881_92f55397ea8c', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.RJS1I3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'GNOME_TERMINAL_SERVICE': ':1.130', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'CONDA_PYTHON_EXE': '/home/luka/anaconda3/bin/python', 'SHELL': '/bin/bash', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/luka/yolo_ws/build/yolobot_gazebo', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'CONDA_EXE': '/home/luka/anaconda3/bin/conda', 'DBUS_STARTER_ADDRESS': 'unix:path=/run/user/1000/bus,guid=23ef5dfd500723e0d2e6f10e6966f2fa', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy/opt/gz_sim_vendor:/opt/ros/jazzy/opt/gz_sensors_vendor:/opt/ros/jazzy/opt/gz_physics_vendor:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_gui_vendor:/opt/ros/jazzy/opt/gz_transport_vendor:/opt/ros/jazzy/opt/gz_rendering_vendor:/opt/ros/jazzy/opt/gz_plugin_vendor:/opt/ros/jazzy/opt/gz_fuel_tools_vendor:/opt/ros/jazzy/opt/gz_msgs_vendor:/opt/ros/jazzy/opt/gz_common_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_ogre_next_vendor:/opt/ros/jazzy/opt/gz_dartsim_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[80.675553] (yolobot_gazebo) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[80.675870] (yolobot_gazebo) StdoutLine: {'line': b'-- Installing: /home/luka/yolo_ws/install/yolobot_gazebo/lib/yolobot_gazebo/start_world_launch\n'}
+[80.676346] (yolobot_gazebo) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/luka/yolo_ws/install/yolobot_gazebo/lib/yolobot_gazebo/start_world_launch" to ""\n'}
+[80.676573] (yolobot_gazebo) StderrLine: {'line': b'\x1b[31mCMake Error at cmake_install.cmake:70 (file):\n'}
+[80.676756] (yolobot_gazebo) StderrLine: {'line': b'  file INSTALL cannot find "/home/luka/yolo_ws/src/yolobot_gazebo/config": No\n'}
+[80.676928] (yolobot_gazebo) StderrLine: {'line': b'  such file or directory.\n'}
+[80.677091] (yolobot_gazebo) StderrLine: {'line': b'\n'}
+[80.677250] (yolobot_gazebo) StderrLine: {'line': b'\x1b[0m\n'}
+[80.678422] (yolobot_gazebo) CommandEnded: {'returncode': 1}
+[80.685316] (yolobot_gazebo) JobEnded: {'identifier': 'yolobot_gazebo', 'rc': 1}
+[80.695747] (yolobot) JobSkipped: {'identifier': 'yolobot'}
+[80.695790] (-) EventReactorShutdown: {}
